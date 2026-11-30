@@ -2,6 +2,262 @@
   {
     "cityId": "varanasi",
     "cityName": "वाराणसी",
+    "title": "Varanasi News: 178 साल पुराने बनारस क्लब के सचिव बनें गौरव दास, अभिनव पांडेय कोषाध्यक्ष",
+    "summary": "Gaurav Das becomes secretary of the 178-year-old Banaras Club; Abhinav Pandey appointed treasurer",
+    "content": "Gaurav Das becomes secretary of the 178-year-old Banaras Club; Abhinav Pandey appointed treasurer",
+    "location": "वाराणसी",
+    "date": "30 Nov 2026, 01:50 AM",
+    "imageUrl": "",
+    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/varanasi/gaurav-das-becomes-secretary-of-the-178-year-old-banaras-club-abhinav-pandey-appointed-treasurer-varanasi-news-c-20-vns1056-1633386-2026-11-30",
+    "sourceName": "Amar Ujala",
+    "isBreaking": true,
+    "id": "varanasi-a068bd33e8e3",
+    "firstSeenAt": "2026-11-30T01:54:19+00:00",
+    "updatedAt": "2026-11-30T01:54:19+00:00"
+  },
+  {
+    "cityId": "varanasi",
+    "cityName": "वाराणसी",
+    "title": "Varanasi News: डॉ. शशिकांत अध्यक्ष, डॉ. नंदनी बनीं शिक्षक संघ में महामंत्री",
+    "summary": "Dr. Shashikant appointed President, Dr. Nandani becomes General Secretary of the Teachers' Association",
+    "content": "Dr. Shashikant appointed President, Dr. Nandani becomes General Secretary of the Teachers' Association",
+    "location": "वाराणसी",
+    "date": "30 Nov 2026, 01:47 AM",
+    "imageUrl": "",
+    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/varanasi/dr-shashikant-appointed-president-dr-nandani-becomes-general-secretary-of-the-teachers-association-varanasi-news-c-20-vns1056-1633252-2026-11-30",
+    "sourceName": "Amar Ujala",
+    "isBreaking": false,
+    "id": "varanasi-f1f8a157f3dd",
+    "firstSeenAt": "2026-11-30T01:54:19+00:00",
+    "updatedAt": "2026-11-30T01:54:19+00:00"
+  },
+  {
+    "cityId": "varanasi",
+    "cityName": "वाराणसी",
+    "title": "Varanasi News: एनपीएस और निजीकरण के विरोध में आंदोलन करेंगे रेलकर्मी",
+    "summary": "Railway employees to protest against NPS and privatization",
+    "content": "Railway employees to protest against NPS and privatization",
+    "location": "वाराणसी",
+    "date": "30 Nov 2026, 01:44 AM",
+    "imageUrl": "",
+    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/varanasi/railway-employees-to-protest-against-nps-and-privatization-varanasi-news-c-20-vns1021-1632739-2026-11-30",
+    "sourceName": "Amar Ujala",
+    "isBreaking": false,
+    "id": "varanasi-f162f908cbbc",
+    "firstSeenAt": "2026-11-30T01:54:19+00:00",
+    "updatedAt": "2026-11-30T01:54:19+00:00"
+  },
+  {
+    "cityId": "varanasi",
+    "cityName": "वाराणसी",
+    "title": "Varanasi News: जेसीआई काशी शिवा के नवनिर्वाचित पदाधिकारियों को दिया प्रशिक्षण",
+    "summary": "Training provided to the newly elected office-bearers of JCI Kashi Shiva",
+    "content": "Training provided to the newly elected office-bearers of JCI Kashi Shiva",
+    "location": "वाराणसी",
+    "date": "30 Nov 2026, 01:44 AM",
+    "imageUrl": "",
+    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/varanasi/training-provided-to-the-newly-elected-office-bearers-of-jci-kashi-shiva-varanasi-news-c-20-vns1056-1633432-2026-11-30",
+    "sourceName": "Amar Ujala",
+    "isBreaking": false,
+    "id": "varanasi-a1cf928a7506",
+    "firstSeenAt": "2026-11-30T01:54:19+00:00",
+    "updatedAt": "2026-11-30T01:54:19+00:00"
+  },
+  {
+    "cityId": "varanasi",
+    "cityName": "वाराणसी",
+    "title": "Varanasi News: एडी के निरीक्षण में इमरजेंसी वार्ड के फर्श पर मिली पुरानी सर्जिकल ब्लेड",
+    "summary": "Old surgical blade found on the floor of the emergency ward during an inspection by the AD.",
+    "content": "Old surgical blade found on the floor of the emergency ward during an inspection by the AD.",
+    "location": "वाराणसी",
+    "date": "30 Nov 2026, 01:44 AM",
+    "imageUrl": "",
+    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/varanasi/old-surgical-blade-found-on-the-floor-of-the-emergency-ward-during-an-inspection-by-the-ad-varanasi-news-c-20-vns1056-1633118-2026-11-30",
+    "sourceName": "Amar Ujala",
+    "isBreaking": false,
+    "id": "varanasi-c5ac99c2c476",
+    "firstSeenAt": "2026-11-30T01:54:19+00:00",
+    "updatedAt": "2026-11-30T01:54:19+00:00"
+  },
+  {
+    "cityId": "varanasi",
+    "cityName": "वाराणसी",
+    "title": "Varanasi News: आईडीए की अध्यक्ष बनीं डॉ.श्वेता, डॉ. अमर अनुपम को पांचवीं बार सचिव की जिम्मेदारी",
+    "summary": "Dr. Shweta becomes IDA President; Dr. Amar Anupam entrusted with the role of Secretary for the fifth time",
+    "content": "Dr. Shweta becomes IDA President; Dr. Amar Anupam entrusted with the role of Secretary for the fifth time",
+    "location": "वाराणसी",
+    "date": "30 Nov 2026, 01:43 AM",
+    "imageUrl": "",
+    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/varanasi/dr-shweta-becomes-ida-president-dr-amar-anupam-entrusted-with-the-role-of-secretary-for-the-fifth-time-varanasi-news-c-20-vns1021-1632735-2026-11-30",
+    "sourceName": "Amar Ujala",
+    "isBreaking": false,
+    "id": "varanasi-3e682264db90",
+    "firstSeenAt": "2026-11-30T01:54:19+00:00",
+    "updatedAt": "2026-11-30T01:54:19+00:00"
+  },
+  {
+    "cityId": "varanasi",
+    "cityName": "वाराणसी",
+    "title": "Varanasi News: एमएसएमई की समस्याओं के समाधान के लिए सिंगल विंडो क्लीयरेंस की मांग",
+    "summary": "Demand for a single-window clearance system to address the problems faced by MSMEs",
+    "content": "Demand for a single-window clearance system to address the problems faced by MSMEs",
+    "location": "वाराणसी",
+    "date": "30 Nov 2026, 01:43 AM",
+    "imageUrl": "",
+    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/varanasi/demand-for-a-single-window-clearance-system-to-address-the-problems-faced-by-msmes-varanasi-news-c-20-vns1056-1633177-2026-11-30",
+    "sourceName": "Amar Ujala",
+    "isBreaking": false,
+    "id": "varanasi-65ed6d7f036e",
+    "firstSeenAt": "2026-11-30T01:54:19+00:00",
+    "updatedAt": "2026-11-30T01:54:19+00:00"
+  },
+  {
+    "cityId": "varanasi",
+    "cityName": "वाराणसी",
+    "title": "Varanasi News: पांच किमी की मिनी मैराथन में प्राची-अरमान रहे सबसे आगे",
+    "summary": "Prachi and Armaan took the lead in the 5 km mini-marathon.",
+    "content": "Prachi and Armaan took the lead in the 5 km mini-marathon.",
+    "location": "वाराणसी",
+    "date": "30 Nov 2026, 01:42 AM",
+    "imageUrl": "",
+    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/varanasi/prachi-and-armaan-took-the-lead-in-the-5-km-mini-marathon-varanasi-news-c-20-vns1056-1632844-2026-11-30",
+    "sourceName": "Amar Ujala",
+    "isBreaking": false,
+    "id": "varanasi-ffa9461ce8ca",
+    "firstSeenAt": "2026-11-30T01:54:19+00:00",
+    "updatedAt": "2026-11-30T01:54:19+00:00"
+  },
+  {
+    "cityId": "mirzapur",
+    "cityName": "मिर्जापुर",
+    "title": "मंंडल की तीनों सीटों पर चुनाव लड़ेगी निषाद पार्टी : डाॅ. संजय",
+    "summary": "Nishad Party will contest all three seats in the division: Dr. Sanjay",
+    "content": "Nishad Party will contest all three seats in the division: Dr. Sanjay",
+    "location": "मिर्जापुर",
+    "date": "30 Nov 2026, 01:27 AM",
+    "imageUrl": "",
+    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/mirzapur/nishad-party-will-contest-all-three-seats-in-the-division-dr-sanjay-mirzapur-news-c-192-1-svns1033-165825-2026-11-30",
+    "sourceName": "Amar Ujala",
+    "isBreaking": false,
+    "id": "mirzapur-c2e975c1c7fd",
+    "firstSeenAt": "2026-11-30T01:54:19+00:00",
+    "updatedAt": "2026-11-30T01:54:19+00:00"
+  },
+  {
+    "cityId": "mirzapur",
+    "cityName": "मिर्जापुर",
+    "title": "Mirzapur News: जिले के दो बाल वैज्ञानिकों के शोध पत्र राष्ट्रीय स्तर पर चयनित",
+    "summary": "Research papers of two child scientists of the district were selected at the national level.",
+    "content": "Research papers of two child scientists of the district were selected at the national level.",
+    "location": "मिर्जापुर",
+    "date": "30 Nov 2026, 01:26 AM",
+    "imageUrl": "",
+    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/mirzapur/research-papers-of-two-child-scientists-of-the-district-were-selected-at-the-national-level-mirzapur-news-c-192-1-svns1033-165819-2026-11-30",
+    "sourceName": "Amar Ujala",
+    "isBreaking": false,
+    "id": "mirzapur-f9115656d752",
+    "firstSeenAt": "2026-11-30T01:54:19+00:00",
+    "updatedAt": "2026-11-30T01:54:19+00:00"
+  },
+  {
+    "cityId": "mirzapur",
+    "cityName": "मिर्जापुर",
+    "title": "Mirzapur News: सलोनी ने उठाया 439.5 किलो वजन, बनीं बेस्ट लिफ्टर",
+    "summary": "Saloni lifted 439.5 kg and became the best lifter.",
+    "content": "Saloni lifted 439.5 kg and became the best lifter.",
+    "location": "मिर्जापुर",
+    "date": "30 Nov 2026, 01:24 AM",
+    "imageUrl": "",
+    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/mirzapur/saloni-lifted-4395-kg-and-became-the-best-lifter-mirzapur-news-c-192-1-svns1034-165808-2026-11-30",
+    "sourceName": "Amar Ujala",
+    "isBreaking": false,
+    "id": "mirzapur-4e05472bd24f",
+    "firstSeenAt": "2026-11-30T01:54:19+00:00",
+    "updatedAt": "2026-11-30T01:54:19+00:00"
+  },
+  {
+    "cityId": "mirzapur",
+    "cityName": "मिर्जापुर",
+    "title": "Mirzapur News: कृतज्ञ के दम पर एचबी ने मिर्जापुर प्रीमियर लीग जीत",
+    "summary": "HB wins Mirzapur Premier League on the strength of Kritagya",
+    "content": "HB wins Mirzapur Premier League on the strength of Kritagya",
+    "location": "मिर्जापुर",
+    "date": "30 Nov 2026, 01:23 AM",
+    "imageUrl": "",
+    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/mirzapur/hb-wins-mirzapur-premier-league-on-the-strength-of-kritagya-mirzapur-news-c-192-1-svns1035-165832-2026-11-30",
+    "sourceName": "Amar Ujala",
+    "isBreaking": false,
+    "id": "mirzapur-4cfeaaebbe9b",
+    "firstSeenAt": "2026-11-30T01:54:19+00:00",
+    "updatedAt": "2026-11-30T01:54:19+00:00"
+  },
+  {
+    "cityId": "mirzapur",
+    "cityName": "मिर्जापुर",
+    "title": "Mirzapur News: प्रदेश स्तरीय हॉकी प्रतियोगिता में खेलेगी विंध्याचल मंडल की टीम",
+    "summary": "The Vindhyachal division team will play in the state-level hockey tournament.",
+    "content": "The Vindhyachal division team will play in the state-level hockey tournament.",
+    "location": "मिर्जापुर",
+    "date": "30 Nov 2026, 01:21 AM",
+    "imageUrl": "",
+    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/mirzapur/the-vindhyachal-division-team-will-play-in-the-state-level-hockey-tournament-mirzapur-news-c-192-1-svns1035-165827-2026-11-30",
+    "sourceName": "Amar Ujala",
+    "isBreaking": false,
+    "id": "mirzapur-5481b968d258",
+    "firstSeenAt": "2026-11-30T01:54:19+00:00",
+    "updatedAt": "2026-11-30T01:54:19+00:00"
+  },
+  {
+    "cityId": "mirzapur",
+    "cityName": "मिर्जापुर",
+    "title": "Mirzapur News: मिर्जापुर में 19 करोड़ रुपये से संवरेंगी नागरिक सुविधाएं",
+    "summary": "Civic amenities in Mirzapur to be upgraded at a cost of Rs 19 crore",
+    "content": "Civic amenities in Mirzapur to be upgraded at a cost of Rs 19 crore",
+    "location": "मिर्जापुर",
+    "date": "30 Nov 2026, 01:20 AM",
+    "imageUrl": "",
+    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/mirzapur/civic-amenities-in-mirzapur-to-be-upgraded-at-a-cost-of-rs-19-crore-mirzapur-news-c-192-1-svns1033-165847-2026-11-30",
+    "sourceName": "Amar Ujala",
+    "isBreaking": false,
+    "id": "mirzapur-91af7bd391b6",
+    "firstSeenAt": "2026-11-30T01:54:19+00:00",
+    "updatedAt": "2026-11-30T01:54:19+00:00"
+  },
+  {
+    "cityId": "mirzapur",
+    "cityName": "मिर्जापुर",
+    "title": "Mirzapur News: मतदाता बनने के लिए आगे आए 4795 युवा",
+    "summary": "4,795 young people come forward to become voters",
+    "content": "4,795 young people come forward to become voters",
+    "location": "मिर्जापुर",
+    "date": "30 Nov 2026, 01:17 AM",
+    "imageUrl": "",
+    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/mirzapur/4795-young-people-come-forward-to-become-voters-mirzapur-news-c-192-1-svns1033-165848-2026-11-30",
+    "sourceName": "Amar Ujala",
+    "isBreaking": false,
+    "id": "mirzapur-8744b11fe9fd",
+    "firstSeenAt": "2026-11-30T01:54:19+00:00",
+    "updatedAt": "2026-11-30T01:54:19+00:00"
+  },
+  {
+    "cityId": "mirzapur",
+    "cityName": "मिर्जापुर",
+    "title": "Mirzapur News: सदस्यता शुल्क जमा करने वाले अधिवक्ता ही कर सकेंगे मतदान",
+    "summary": "Only advocates who have paid their membership fee will be eligible to vote.",
+    "content": "Only advocates who have paid their membership fee will be eligible to vote.",
+    "location": "मिर्जापुर",
+    "date": "30 Nov 2026, 01:15 AM",
+    "imageUrl": "",
+    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/mirzapur/only-advocates-who-have-paid-their-membership-fee-will-be-eligible-to-vote-mirzapur-news-c-192-1-svns1033-165821-2026-11-30",
+    "sourceName": "Amar Ujala",
+    "isBreaking": false,
+    "id": "mirzapur-fce524cf8486",
+    "firstSeenAt": "2026-11-30T01:54:19+00:00",
+    "updatedAt": "2026-11-30T01:54:19+00:00"
+  },
+  {
+    "cityId": "varanasi",
+    "cityName": "वाराणसी",
     "title": "बनारस बिनाले में झारखंड के कलाकारों ने छह लोकनृत्यों से सुनाई आदिवासी समाज की कहानियां",
     "summary": "काशी के बनारस बिनाले में झारखंड के गुमला जिले के मुंडा आदिवासी कलाकारों ने अपनी लोक परंपराओं और जीवन दर्शन को छह पारंपरिक नृत्यों से जीवंत किया। इन प्रस्तुतियों ने विवाह, बालिका जीवन, युवा शक्ति और प्रकृति से जुड़ाव जैसे विषयों को मांदर, नगाड़ा और ढोल की थाप पर अभिव्यक्त किया।",
     "content": "काशी के बनारस बिनाले में झारखंड के गुमला जिले के मुंडा आदिवासी कलाकारों ने अपनी लोक परंपराओं और जीवन दर्शन को छह पारंपरिक नृत्यों से जीवंत किया। इन प्रस्तुतियों ने विवाह, बालिका जीवन, युवा शक्ति और प्रकृति से जुड़ाव जैसे विषयों को मांदर, नगाड़ा और ढोल की थाप पर अभिव्यक्त किया।",
@@ -10,10 +266,10 @@
     "imageUrl": "https://www.jagranimages.com/images/2026/11/29/template/image/binale-1795956628117.webp",
     "sourceUrl": "https://www.jagran.com/uttar-pradesh/varanasi-city-at-the-banaras-biennale-artists-from-jharkhand-narrated-stories-of-the-tribal-community-through-six-folk-dances-40452471.html",
     "sourceName": "Dainik Jagran",
-    "isBreaking": true,
+    "isBreaking": false,
     "id": "varanasi-ef1156dc47ca",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -29,7 +285,7 @@
     "isBreaking": false,
     "id": "varanasi-0f4abd48f307",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -45,7 +301,7 @@
     "isBreaking": false,
     "id": "varanasi-e3513aea5e54",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -61,7 +317,7 @@
     "isBreaking": false,
     "id": "varanasi-cf8c1664339e",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -77,7 +333,7 @@
     "isBreaking": false,
     "id": "varanasi-53c57ed5227f",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -93,7 +349,7 @@
     "isBreaking": false,
     "id": "varanasi-97a7f04ea192",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -109,7 +365,7 @@
     "isBreaking": false,
     "id": "varanasi-bbca91692b57",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -125,7 +381,7 @@
     "isBreaking": false,
     "id": "varanasi-7885db70511c",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -141,7 +397,7 @@
     "isBreaking": false,
     "id": "varanasi-c2daffa6302e",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -157,7 +413,7 @@
     "isBreaking": false,
     "id": "varanasi-093f89df2baa",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -173,7 +429,7 @@
     "isBreaking": false,
     "id": "varanasi-b8d827f42d16",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -189,7 +445,7 @@
     "isBreaking": false,
     "id": "varanasi-57309df481a6",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -205,7 +461,7 @@
     "isBreaking": false,
     "id": "varanasi-7135b3fad9ee",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -221,7 +477,7 @@
     "isBreaking": false,
     "id": "varanasi-b415d72c5293",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -237,7 +493,7 @@
     "isBreaking": false,
     "id": "varanasi-146f68ab70ec",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -253,7 +509,7 @@
     "isBreaking": false,
     "id": "varanasi-bedeb61f758a",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -269,7 +525,7 @@
     "isBreaking": false,
     "id": "mirzapur-9df6d15d912f",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -285,7 +541,7 @@
     "isBreaking": false,
     "id": "jaunpur-359e4e9e80e8",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -301,7 +557,7 @@
     "isBreaking": false,
     "id": "jaunpur-049019b82f31",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -317,7 +573,7 @@
     "isBreaking": false,
     "id": "jaunpur-0f97f6e961f0",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -333,7 +589,7 @@
     "isBreaking": false,
     "id": "jaunpur-3b24a6c45308",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -349,7 +605,7 @@
     "isBreaking": false,
     "id": "jaunpur-8f98e08d058e",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -365,7 +621,7 @@
     "isBreaking": false,
     "id": "jaunpur-7503b3cc85c1",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -381,7 +637,7 @@
     "isBreaking": false,
     "id": "jaunpur-bce06cfb702b",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -397,7 +653,7 @@
     "isBreaking": false,
     "id": "jaunpur-7ec466502851",
     "firstSeenAt": "2026-11-29T19:10:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -413,7 +669,7 @@
     "isBreaking": false,
     "id": "varanasi-b48726de0838",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -429,7 +685,7 @@
     "isBreaking": false,
     "id": "varanasi-74313ffeb17d",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -445,7 +701,7 @@
     "isBreaking": false,
     "id": "varanasi-a5912d7a2e6f",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -461,7 +717,7 @@
     "isBreaking": false,
     "id": "varanasi-f06307dd5972",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -477,7 +733,7 @@
     "isBreaking": false,
     "id": "varanasi-2a1eb3486b2e",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -493,7 +749,7 @@
     "isBreaking": false,
     "id": "varanasi-0882f06bad52",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -509,7 +765,7 @@
     "isBreaking": false,
     "id": "varanasi-d0ca3dca2619",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -525,7 +781,7 @@
     "isBreaking": false,
     "id": "varanasi-9a2509a1d0b9",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -541,7 +797,7 @@
     "isBreaking": false,
     "id": "varanasi-ef272112c19a",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -557,7 +813,7 @@
     "isBreaking": false,
     "id": "varanasi-db42f489670e",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -573,7 +829,7 @@
     "isBreaking": false,
     "id": "varanasi-3a5012c817fc",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -589,7 +845,7 @@
     "isBreaking": false,
     "id": "varanasi-e118d221bf82",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -605,7 +861,7 @@
     "isBreaking": false,
     "id": "varanasi-e7cdea51d629",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -621,7 +877,7 @@
     "isBreaking": false,
     "id": "varanasi-96755a879ed9",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -637,7 +893,7 @@
     "isBreaking": false,
     "id": "varanasi-d2cbcb58bb91",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -653,7 +909,7 @@
     "isBreaking": false,
     "id": "varanasi-06dfa4e574b2",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -669,7 +925,7 @@
     "isBreaking": false,
     "id": "mirzapur-747559f67176",
     "firstSeenAt": "2026-11-29T10:14:16+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -685,7 +941,7 @@
     "isBreaking": false,
     "id": "varanasi-7ce32a6cdd2c",
     "firstSeenAt": "2026-11-29T01:58:52+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -701,7 +957,7 @@
     "isBreaking": false,
     "id": "varanasi-1414e4d64863",
     "firstSeenAt": "2026-11-29T01:58:52+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -717,7 +973,7 @@
     "isBreaking": false,
     "id": "varanasi-b640fdfe65f8",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -733,7 +989,7 @@
     "isBreaking": false,
     "id": "varanasi-4bab395d37ca",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -749,7 +1005,7 @@
     "isBreaking": false,
     "id": "varanasi-b83d91bc7183",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -765,7 +1021,7 @@
     "isBreaking": false,
     "id": "varanasi-11ca732d7729",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -781,7 +1037,7 @@
     "isBreaking": false,
     "id": "varanasi-54a712ed0ab8",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -797,7 +1053,7 @@
     "isBreaking": false,
     "id": "varanasi-da8a030b3756",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -813,7 +1069,7 @@
     "isBreaking": false,
     "id": "varanasi-e1dca2e102e6",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -829,7 +1085,7 @@
     "isBreaking": false,
     "id": "varanasi-38fd5f93e8e9",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -845,7 +1101,7 @@
     "isBreaking": false,
     "id": "varanasi-06ed63f3d31d",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -861,7 +1117,7 @@
     "isBreaking": false,
     "id": "varanasi-930974034ea0",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -877,7 +1133,7 @@
     "isBreaking": false,
     "id": "varanasi-870cb2bad6a5",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -893,7 +1149,7 @@
     "isBreaking": false,
     "id": "varanasi-33f465a5ede6",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -909,7 +1165,7 @@
     "isBreaking": false,
     "id": "varanasi-9d59cfb9636e",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -925,7 +1181,7 @@
     "isBreaking": false,
     "id": "varanasi-35546b72ee60",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -941,7 +1197,7 @@
     "isBreaking": false,
     "id": "varanasi-ef0a47b243fb",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -957,7 +1213,7 @@
     "isBreaking": false,
     "id": "varanasi-c485517ab8f0",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -973,7 +1229,7 @@
     "isBreaking": false,
     "id": "mirzapur-fc96bc769363",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -989,7 +1245,7 @@
     "isBreaking": false,
     "id": "mirzapur-859e3a7f09e8",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1005,7 +1261,7 @@
     "isBreaking": false,
     "id": "mirzapur-991d2c5c7e3b",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1021,7 +1277,7 @@
     "isBreaking": false,
     "id": "mirzapur-59bbe8bb5845",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1037,7 +1293,7 @@
     "isBreaking": false,
     "id": "mirzapur-22ba4cc8228d",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1053,7 +1309,7 @@
     "isBreaking": false,
     "id": "mirzapur-9f8ff26050a0",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1069,7 +1325,7 @@
     "isBreaking": false,
     "id": "mirzapur-04dd759564a7",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1085,7 +1341,7 @@
     "isBreaking": false,
     "id": "mirzapur-7d3c8df8bc6e",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1101,7 +1357,7 @@
     "isBreaking": false,
     "id": "mirzapur-0de919ee3b79",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1117,7 +1373,7 @@
     "isBreaking": false,
     "id": "mirzapur-3b3cbd79a90f",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1133,7 +1389,7 @@
     "isBreaking": false,
     "id": "mirzapur-d00fad746670",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -1149,7 +1405,7 @@
     "isBreaking": false,
     "id": "jaunpur-fac7c4a48f96",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -1165,7 +1421,7 @@
     "isBreaking": false,
     "id": "jaunpur-192716ebc899",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -1181,7 +1437,7 @@
     "isBreaking": false,
     "id": "jaunpur-16d215340456",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -1197,7 +1453,7 @@
     "isBreaking": false,
     "id": "jaunpur-ee89848d4f04",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -1213,7 +1469,7 @@
     "isBreaking": false,
     "id": "jaunpur-39a59aeb15ec",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -1229,7 +1485,7 @@
     "isBreaking": false,
     "id": "jaunpur-bb25869bded8",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -1245,7 +1501,7 @@
     "isBreaking": false,
     "id": "jaunpur-ed892dcca564",
     "firstSeenAt": "2026-11-28T20:52:17+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1261,7 +1517,7 @@
     "isBreaking": false,
     "id": "varanasi-806c4aff210a",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1277,7 +1533,7 @@
     "isBreaking": false,
     "id": "varanasi-82332f4920fa",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1293,7 +1549,7 @@
     "isBreaking": false,
     "id": "varanasi-9a445fb8efc0",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1309,7 +1565,7 @@
     "isBreaking": false,
     "id": "varanasi-e76e102d2668",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1325,7 +1581,7 @@
     "isBreaking": false,
     "id": "varanasi-faf43894d58b",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1341,7 +1597,7 @@
     "isBreaking": false,
     "id": "varanasi-e08956892664",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1357,7 +1613,7 @@
     "isBreaking": false,
     "id": "varanasi-558449dc4c0c",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1373,7 +1629,7 @@
     "isBreaking": false,
     "id": "varanasi-40b9cdb693bb",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1389,7 +1645,7 @@
     "isBreaking": false,
     "id": "varanasi-712bb8a79bf4",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1405,7 +1661,7 @@
     "isBreaking": false,
     "id": "varanasi-e73fccee8cf4",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1421,7 +1677,7 @@
     "isBreaking": false,
     "id": "varanasi-7b5deda0862b",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1437,7 +1693,7 @@
     "isBreaking": false,
     "id": "varanasi-5a86803ebc9c",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1453,7 +1709,7 @@
     "isBreaking": false,
     "id": "varanasi-676bdbe76de8",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1469,7 +1725,7 @@
     "isBreaking": false,
     "id": "varanasi-5533e90d043c",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1485,7 +1741,7 @@
     "isBreaking": false,
     "id": "varanasi-b714adff8cd2",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1501,7 +1757,7 @@
     "isBreaking": false,
     "id": "varanasi-b1178efbf543",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1517,7 +1773,7 @@
     "isBreaking": false,
     "id": "mirzapur-d387defd6a9d",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1533,7 +1789,7 @@
     "isBreaking": false,
     "id": "mirzapur-b40a6971ffcd",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1549,7 +1805,7 @@
     "isBreaking": false,
     "id": "mirzapur-ba7b54280314",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1565,7 +1821,7 @@
     "isBreaking": false,
     "id": "mirzapur-61de626e8f01",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1581,7 +1837,7 @@
     "isBreaking": false,
     "id": "mirzapur-b14e4804e028",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -1597,7 +1853,7 @@
     "isBreaking": false,
     "id": "jaunpur-a75bf4f798d0",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -1613,7 +1869,7 @@
     "isBreaking": false,
     "id": "jaunpur-c232bea57ac4",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -1629,7 +1885,7 @@
     "isBreaking": false,
     "id": "jaunpur-728ee7493c0d",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -1645,7 +1901,7 @@
     "isBreaking": false,
     "id": "jaunpur-a249ff1cf403",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -1661,7 +1917,7 @@
     "isBreaking": false,
     "id": "jaunpur-dcf767895fab",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -1677,7 +1933,7 @@
     "isBreaking": false,
     "id": "jaunpur-a900cdc9dac9",
     "firstSeenAt": "2026-11-28T12:53:46+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1693,7 +1949,7 @@
     "isBreaking": false,
     "id": "varanasi-a93a45e0dc02",
     "firstSeenAt": "2026-11-28T03:51:02+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1709,7 +1965,7 @@
     "isBreaking": false,
     "id": "varanasi-06f784eea744",
     "firstSeenAt": "2026-11-28T03:51:02+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -1725,7 +1981,7 @@
     "isBreaking": false,
     "id": "jaunpur-b9ec417924ce",
     "firstSeenAt": "2026-11-28T03:51:02+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1741,7 +1997,7 @@
     "isBreaking": false,
     "id": "varanasi-1b69fc55c1a1",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1757,7 +2013,7 @@
     "isBreaking": false,
     "id": "varanasi-f6b11ffe38cb",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1773,7 +2029,7 @@
     "isBreaking": false,
     "id": "varanasi-2bbdc15df858",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1789,7 +2045,7 @@
     "isBreaking": false,
     "id": "varanasi-9bc926757f8f",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1805,7 +2061,7 @@
     "isBreaking": false,
     "id": "varanasi-75da9216a2aa",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1821,7 +2077,7 @@
     "isBreaking": false,
     "id": "varanasi-0e617bc0a637",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1837,7 +2093,7 @@
     "isBreaking": false,
     "id": "varanasi-bb1bd7265c3c",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1853,7 +2109,7 @@
     "isBreaking": false,
     "id": "varanasi-8b3ef1ddb39a",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1869,7 +2125,7 @@
     "isBreaking": false,
     "id": "varanasi-28cb938a3a13",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1885,7 +2141,7 @@
     "isBreaking": false,
     "id": "varanasi-4ee9069815d7",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1901,7 +2157,7 @@
     "isBreaking": false,
     "id": "varanasi-a4d36a06c1d6",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1917,7 +2173,7 @@
     "isBreaking": false,
     "id": "varanasi-3e0ac610862b",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1933,7 +2189,7 @@
     "isBreaking": false,
     "id": "varanasi-bdd459549da9",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -1949,7 +2205,7 @@
     "isBreaking": false,
     "id": "varanasi-c2b9fc117851",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1965,7 +2221,7 @@
     "isBreaking": false,
     "id": "mirzapur-8d65547bd7c8",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1981,7 +2237,7 @@
     "isBreaking": false,
     "id": "mirzapur-a0a43993e165",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -1997,7 +2253,7 @@
     "isBreaking": false,
     "id": "mirzapur-48d7107518c3",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2013,7 +2269,7 @@
     "isBreaking": false,
     "id": "mirzapur-260fdfb3f5fb",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2029,7 +2285,7 @@
     "isBreaking": false,
     "id": "mirzapur-f550dfa8d3d3",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2045,7 +2301,7 @@
     "isBreaking": false,
     "id": "mirzapur-3dda8bda78c4",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2061,7 +2317,7 @@
     "isBreaking": false,
     "id": "mirzapur-f5553bba9870",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2077,7 +2333,7 @@
     "isBreaking": false,
     "id": "mirzapur-2e5498e9d25e",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2093,7 +2349,7 @@
     "isBreaking": false,
     "id": "mirzapur-96ebb938e3e2",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2109,7 +2365,7 @@
     "isBreaking": false,
     "id": "mirzapur-8b4d47820ada",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -2125,7 +2381,7 @@
     "isBreaking": false,
     "id": "jaunpur-4fda4da5c0ac",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -2141,7 +2397,7 @@
     "isBreaking": false,
     "id": "jaunpur-4e31d0d0a143",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -2157,7 +2413,7 @@
     "isBreaking": false,
     "id": "jaunpur-588438a07c1d",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -2173,7 +2429,7 @@
     "isBreaking": false,
     "id": "jaunpur-ec837ef163af",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -2189,7 +2445,7 @@
     "isBreaking": false,
     "id": "jaunpur-59884b05f268",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -2205,7 +2461,7 @@
     "isBreaking": false,
     "id": "jaunpur-21fb7963e55a",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -2221,7 +2477,7 @@
     "isBreaking": false,
     "id": "jaunpur-888853dbe7ba",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -2237,7 +2493,7 @@
     "isBreaking": false,
     "id": "jaunpur-c2d9b30f5c61",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -2253,7 +2509,7 @@
     "isBreaking": false,
     "id": "jaunpur-ec6cfab8e5e0",
     "firstSeenAt": "2026-11-27T21:08:39+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2269,7 +2525,7 @@
     "isBreaking": false,
     "id": "varanasi-5b410c52d6c0",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2285,7 +2541,7 @@
     "isBreaking": false,
     "id": "varanasi-ca69372b913d",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2301,7 +2557,7 @@
     "isBreaking": false,
     "id": "varanasi-710732eca553",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2317,7 +2573,7 @@
     "isBreaking": false,
     "id": "varanasi-1ac6befed76d",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2333,7 +2589,7 @@
     "isBreaking": false,
     "id": "varanasi-1fe15346157b",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2349,7 +2605,7 @@
     "isBreaking": false,
     "id": "varanasi-4774ca5b980d",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2365,7 +2621,7 @@
     "isBreaking": false,
     "id": "varanasi-5e8106389a13",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2381,7 +2637,7 @@
     "isBreaking": false,
     "id": "varanasi-5073120d5959",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2397,7 +2653,7 @@
     "isBreaking": false,
     "id": "varanasi-94ac5a7d8bbe",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2413,7 +2669,7 @@
     "isBreaking": false,
     "id": "varanasi-d53c50ba66d5",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2429,7 +2685,7 @@
     "isBreaking": false,
     "id": "varanasi-4b077523681f",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2445,7 +2701,7 @@
     "isBreaking": false,
     "id": "varanasi-4960bf9fd28c",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2461,7 +2717,7 @@
     "isBreaking": false,
     "id": "varanasi-5768d2bd5739",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2477,7 +2733,7 @@
     "isBreaking": false,
     "id": "varanasi-5ef2772edba8",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2493,7 +2749,7 @@
     "isBreaking": false,
     "id": "varanasi-2ff6c0615fdc",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2509,7 +2765,7 @@
     "isBreaking": false,
     "id": "mirzapur-43bbd597f773",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2525,7 +2781,7 @@
     "isBreaking": false,
     "id": "mirzapur-9271f9919c88",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2541,7 +2797,7 @@
     "isBreaking": false,
     "id": "mirzapur-68751c3fd484",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2557,7 +2813,7 @@
     "isBreaking": false,
     "id": "mirzapur-688acae464f3",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -2573,7 +2829,7 @@
     "isBreaking": false,
     "id": "jaunpur-a4786969cdef",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -2589,7 +2845,7 @@
     "isBreaking": false,
     "id": "jaunpur-daf7df72bdc8",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -2605,7 +2861,7 @@
     "isBreaking": false,
     "id": "jaunpur-87f613136c08",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -2621,7 +2877,7 @@
     "isBreaking": false,
     "id": "jaunpur-bd1ab03d1d28",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -2637,7 +2893,7 @@
     "isBreaking": false,
     "id": "jaunpur-b411ce2c8a64",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -2653,7 +2909,7 @@
     "isBreaking": false,
     "id": "jaunpur-31f71b3def75",
     "firstSeenAt": "2026-11-27T12:03:19+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2669,7 +2925,7 @@
     "isBreaking": false,
     "id": "varanasi-1d83e7837a2d",
     "firstSeenAt": "2026-11-27T02:47:07+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2685,7 +2941,7 @@
     "isBreaking": false,
     "id": "varanasi-c899b871ce0a",
     "firstSeenAt": "2026-11-27T02:47:07+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2701,7 +2957,7 @@
     "isBreaking": false,
     "id": "varanasi-d909d6e89345",
     "firstSeenAt": "2026-11-27T02:47:07+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2717,7 +2973,7 @@
     "isBreaking": false,
     "id": "varanasi-fc69779cb666",
     "firstSeenAt": "2026-11-27T02:47:07+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2733,7 +2989,7 @@
     "isBreaking": false,
     "id": "varanasi-2dfc20bc5189",
     "firstSeenAt": "2026-11-27T02:47:07+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2749,7 +3005,7 @@
     "isBreaking": false,
     "id": "varanasi-c32c7f2c8079",
     "firstSeenAt": "2026-11-27T02:47:07+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2765,7 +3021,7 @@
     "isBreaking": false,
     "id": "mirzapur-cbefaddb3efe",
     "firstSeenAt": "2026-11-27T02:47:07+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2781,7 +3037,7 @@
     "isBreaking": false,
     "id": "mirzapur-76b9761bcd21",
     "firstSeenAt": "2026-11-27T02:47:07+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2797,7 +3053,7 @@
     "isBreaking": false,
     "id": "mirzapur-17d832f6a2db",
     "firstSeenAt": "2026-11-27T02:47:07+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2813,7 +3069,7 @@
     "isBreaking": false,
     "id": "mirzapur-52c67275dda8",
     "firstSeenAt": "2026-11-27T02:47:07+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2829,7 +3085,7 @@
     "isBreaking": false,
     "id": "mirzapur-0a3de605139c",
     "firstSeenAt": "2026-11-27T02:47:07+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2845,7 +3101,7 @@
     "isBreaking": false,
     "id": "mirzapur-0d235c6fe4b2",
     "firstSeenAt": "2026-11-27T02:47:07+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2861,7 +3117,7 @@
     "isBreaking": false,
     "id": "mirzapur-0c72f537f537",
     "firstSeenAt": "2026-11-27T02:47:07+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -2877,7 +3133,7 @@
     "isBreaking": false,
     "id": "mirzapur-d0747b8d4a76",
     "firstSeenAt": "2026-11-27T02:47:07+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2893,7 +3149,7 @@
     "isBreaking": false,
     "id": "varanasi-7981a93202b8",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2909,7 +3165,7 @@
     "isBreaking": false,
     "id": "varanasi-ae2e8abd3f3e",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2925,7 +3181,7 @@
     "isBreaking": false,
     "id": "varanasi-aa017086ef83",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2941,7 +3197,7 @@
     "isBreaking": false,
     "id": "varanasi-6a761bd432d3",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2957,7 +3213,7 @@
     "isBreaking": false,
     "id": "varanasi-31375058968c",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2973,7 +3229,7 @@
     "isBreaking": false,
     "id": "varanasi-116717a64752",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -2989,7 +3245,7 @@
     "isBreaking": false,
     "id": "varanasi-69cd3e50fd21",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3005,7 +3261,7 @@
     "isBreaking": false,
     "id": "varanasi-03c823532c0d",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3021,7 +3277,7 @@
     "isBreaking": false,
     "id": "varanasi-924dad27b0ca",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3037,7 +3293,7 @@
     "isBreaking": false,
     "id": "varanasi-f8372869cc33",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3053,7 +3309,7 @@
     "isBreaking": false,
     "id": "varanasi-20668cce6ea4",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3069,7 +3325,7 @@
     "isBreaking": false,
     "id": "varanasi-81fbe8401b11",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3085,7 +3341,7 @@
     "isBreaking": false,
     "id": "varanasi-3b293b0ef2fa",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3101,7 +3357,7 @@
     "isBreaking": false,
     "id": "varanasi-9ddabed5dcef",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -3117,7 +3373,7 @@
     "isBreaking": false,
     "id": "mirzapur-ef9db402c6f1",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -3133,7 +3389,7 @@
     "isBreaking": false,
     "id": "mirzapur-b33c8252992f",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -3149,7 +3405,7 @@
     "isBreaking": false,
     "id": "mirzapur-bdbce53c400b",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -3165,7 +3421,7 @@
     "isBreaking": false,
     "id": "mirzapur-4f751dde9142",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3181,7 +3437,7 @@
     "isBreaking": false,
     "id": "jaunpur-4dbaa35ff3e4",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3197,7 +3453,7 @@
     "isBreaking": false,
     "id": "jaunpur-6d6907982438",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3213,7 +3469,7 @@
     "isBreaking": false,
     "id": "jaunpur-c21064e3c896",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3229,7 +3485,7 @@
     "isBreaking": false,
     "id": "jaunpur-5f076e4a61ba",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3245,7 +3501,7 @@
     "isBreaking": false,
     "id": "jaunpur-1fca3a31162e",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3261,7 +3517,7 @@
     "isBreaking": false,
     "id": "jaunpur-7b59d4377c87",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3277,7 +3533,7 @@
     "isBreaking": false,
     "id": "jaunpur-c333f21b93b9",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3293,7 +3549,7 @@
     "isBreaking": false,
     "id": "jaunpur-c5591023e385",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3309,7 +3565,7 @@
     "isBreaking": false,
     "id": "jaunpur-610142125f0d",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3325,7 +3581,7 @@
     "isBreaking": false,
     "id": "jaunpur-bc50e29af766",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3341,7 +3597,7 @@
     "isBreaking": false,
     "id": "jaunpur-280285ac2662",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3357,7 +3613,7 @@
     "isBreaking": false,
     "id": "jaunpur-902ffc05d987",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3373,7 +3629,7 @@
     "isBreaking": false,
     "id": "jaunpur-1c3f2e9ed97b",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3389,7 +3645,7 @@
     "isBreaking": false,
     "id": "jaunpur-1affff89375c",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3405,7 +3661,7 @@
     "isBreaking": false,
     "id": "jaunpur-a4de27f6ac1b",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3421,7 +3677,7 @@
     "isBreaking": false,
     "id": "jaunpur-6e716e5e0361",
     "firstSeenAt": "2026-11-26T19:32:58+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3437,7 +3693,7 @@
     "isBreaking": false,
     "id": "varanasi-323f8386942c",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3453,7 +3709,7 @@
     "isBreaking": false,
     "id": "varanasi-3f7e17d36db0",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3469,7 +3725,7 @@
     "isBreaking": false,
     "id": "varanasi-f4ab861ced41",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3485,7 +3741,7 @@
     "isBreaking": false,
     "id": "varanasi-a1d6e5a676b5",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3501,7 +3757,7 @@
     "isBreaking": false,
     "id": "varanasi-41a3168d3d47",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3517,7 +3773,7 @@
     "isBreaking": false,
     "id": "varanasi-fccddc0f07da",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3533,7 +3789,7 @@
     "isBreaking": false,
     "id": "varanasi-ac7061cb0260",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3549,7 +3805,7 @@
     "isBreaking": false,
     "id": "varanasi-1ee86a14f485",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3565,7 +3821,7 @@
     "isBreaking": false,
     "id": "varanasi-0396aa6ac0bb",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3581,7 +3837,7 @@
     "isBreaking": false,
     "id": "varanasi-a9ba86509728",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3597,7 +3853,7 @@
     "isBreaking": false,
     "id": "varanasi-ffd4391c6b82",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3613,7 +3869,7 @@
     "isBreaking": false,
     "id": "varanasi-daf8176aa417",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3629,7 +3885,7 @@
     "isBreaking": false,
     "id": "varanasi-45e2fe49b003",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3645,7 +3901,7 @@
     "isBreaking": false,
     "id": "varanasi-b4320e10b212",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3661,7 +3917,7 @@
     "isBreaking": false,
     "id": "varanasi-85faeb1575b2",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3677,7 +3933,7 @@
     "isBreaking": false,
     "id": "varanasi-03f70fb778cb",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3693,7 +3949,7 @@
     "isBreaking": false,
     "id": "jaunpur-8863dea755fe",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3709,7 +3965,7 @@
     "isBreaking": false,
     "id": "jaunpur-5e5e23ba60bd",
     "firstSeenAt": "2026-11-26T09:26:04+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3725,7 +3981,7 @@
     "isBreaking": false,
     "id": "varanasi-748e2e2eddbb",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3741,7 +3997,7 @@
     "isBreaking": false,
     "id": "varanasi-aa3994a18430",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3757,7 +4013,7 @@
     "isBreaking": false,
     "id": "varanasi-b0eb190c3ddd",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3773,7 +4029,7 @@
     "isBreaking": false,
     "id": "varanasi-f64923888135",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3789,7 +4045,7 @@
     "isBreaking": false,
     "id": "varanasi-355f9793cadf",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3805,7 +4061,7 @@
     "isBreaking": false,
     "id": "varanasi-5d91ca7376a8",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3821,7 +4077,7 @@
     "isBreaking": false,
     "id": "varanasi-2870f2ee6115",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3837,7 +4093,7 @@
     "isBreaking": false,
     "id": "varanasi-1caa46182748",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -3853,7 +4109,7 @@
     "isBreaking": false,
     "id": "varanasi-64b41d83f449",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -3869,7 +4125,7 @@
     "isBreaking": false,
     "id": "mirzapur-88a1c0a0c6d2",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -3885,7 +4141,7 @@
     "isBreaking": false,
     "id": "mirzapur-61cffffb4e7e",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -3901,7 +4157,7 @@
     "isBreaking": false,
     "id": "mirzapur-6a93a3d41487",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -3917,7 +4173,7 @@
     "isBreaking": false,
     "id": "mirzapur-cebf5e980e8b",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -3933,7 +4189,7 @@
     "isBreaking": false,
     "id": "mirzapur-9193ba7234e2",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -3949,7 +4205,7 @@
     "isBreaking": false,
     "id": "mirzapur-5db74997c5b8",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -3965,7 +4221,7 @@
     "isBreaking": false,
     "id": "mirzapur-aa8279236f76",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -3981,7 +4237,7 @@
     "isBreaking": false,
     "id": "mirzapur-f21d5fa8f1ed",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -3997,7 +4253,7 @@
     "isBreaking": false,
     "id": "jaunpur-bc65aae61fc0",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -4013,7 +4269,7 @@
     "isBreaking": false,
     "id": "jaunpur-935783653d91",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -4029,7 +4285,7 @@
     "isBreaking": false,
     "id": "jaunpur-7c9924549fea",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -4045,7 +4301,7 @@
     "isBreaking": false,
     "id": "jaunpur-8b79b1caa45e",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -4061,7 +4317,7 @@
     "isBreaking": false,
     "id": "jaunpur-952a595bc9ae",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -4077,7 +4333,7 @@
     "isBreaking": false,
     "id": "jaunpur-59ac651f91de",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -4093,7 +4349,7 @@
     "isBreaking": false,
     "id": "jaunpur-05c99c999af7",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "jaunpur",
@@ -4109,7 +4365,7 @@
     "isBreaking": false,
     "id": "jaunpur-8142396cd401",
     "firstSeenAt": "2026-11-26T00:14:15+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -4125,7 +4381,7 @@
     "isBreaking": false,
     "id": "varanasi-d1e3d0406c67",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -4141,7 +4397,7 @@
     "isBreaking": false,
     "id": "varanasi-e7442ed5825b",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -4157,7 +4413,7 @@
     "isBreaking": false,
     "id": "varanasi-676d9f71c0dc",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -4173,7 +4429,7 @@
     "isBreaking": false,
     "id": "varanasi-398b41e05eae",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -4189,7 +4445,7 @@
     "isBreaking": false,
     "id": "varanasi-5fa34343e75b",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -4205,7 +4461,7 @@
     "isBreaking": false,
     "id": "varanasi-8ac7cecd2e8e",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -4221,7 +4477,7 @@
     "isBreaking": false,
     "id": "varanasi-9752c6e234bd",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -4237,7 +4493,7 @@
     "isBreaking": false,
     "id": "varanasi-dd855ce63a40",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -4253,7 +4509,7 @@
     "isBreaking": false,
     "id": "varanasi-3a416a8acc01",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -4269,7 +4525,7 @@
     "isBreaking": false,
     "id": "varanasi-2cc4ed026565",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -4285,7 +4541,7 @@
     "isBreaking": false,
     "id": "varanasi-707fdd5087bc",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -4301,7 +4557,7 @@
     "isBreaking": false,
     "id": "varanasi-d06322722cb6",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -4317,7 +4573,7 @@
     "isBreaking": false,
     "id": "varanasi-8fad36d94c91",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -4333,7 +4589,7 @@
     "isBreaking": false,
     "id": "varanasi-b29b0efdf827",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -4349,7 +4605,7 @@
     "isBreaking": false,
     "id": "varanasi-44a9de100dce",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "varanasi",
@@ -4365,7 +4621,7 @@
     "isBreaking": false,
     "id": "varanasi-8b79ede9b96d",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -4381,7 +4637,7 @@
     "isBreaking": false,
     "id": "mirzapur-d2fdc747efa7",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -4397,7 +4653,7 @@
     "isBreaking": false,
     "id": "mirzapur-d6ae9f27ba8a",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -4413,7 +4669,7 @@
     "isBreaking": false,
     "id": "mirzapur-444a49089ca7",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -4429,7 +4685,7 @@
     "isBreaking": false,
     "id": "mirzapur-20f2dd393883",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -4445,7 +4701,7 @@
     "isBreaking": false,
     "id": "mirzapur-bdfd39a58de4",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -4461,7 +4717,7 @@
     "isBreaking": false,
     "id": "mirzapur-b42b7e04a0c2",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -4477,7 +4733,7 @@
     "isBreaking": false,
     "id": "mirzapur-5100d7e37ed4",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -4493,7 +4749,7 @@
     "isBreaking": false,
     "id": "mirzapur-6916801c5c64",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -4509,7 +4765,7 @@
     "isBreaking": false,
     "id": "mirzapur-d53604e35077",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -4525,7 +4781,7 @@
     "isBreaking": false,
     "id": "mirzapur-898b7f1d7658",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   },
   {
     "cityId": "mirzapur",
@@ -4541,262 +4797,6 @@
     "isBreaking": false,
     "id": "mirzapur-ba203e416f46",
     "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
-  },
-  {
-    "cityId": "mirzapur",
-    "cityName": "मिर्जापुर",
-    "title": "VIDEO: केबी डिग्री कॉलेज में मतदाता सूची के महत्व पर हुई क्विज प्रतियोगिता",
-    "summary": "VIDEO: केबी डिग्री कॉलेज में मतदाता सूची के महत्व पर हुई क्विज प्रतियोगिता",
-    "content": "VIDEO: केबी डिग्री कॉलेज में मतदाता सूची के महत्व पर हुई क्विज प्रतियोगिता",
-    "location": "मिर्जापुर",
-    "date": "25 Nov 2026, 04:20 AM",
-    "imageUrl": "",
-    "sourceUrl": "https://www.amarujala.com/video/uttar-pradesh/mirzapur/video-mirzapur-quiz-competition-on-the-importance-of-the-electoral-roll-held-at-kb-degree-college-2026-11-25",
-    "sourceName": "Amar Ujala",
-    "isBreaking": false,
-    "id": "mirzapur-89d8f1cf96f7",
-    "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
-  },
-  {
-    "cityId": "jaunpur",
-    "cityName": "जौनपुर",
-    "title": "जौनपुर में उपमुख्यमंत्री केशव प्रसाद मौर्य ने की विकास कार्यों की समीक्षा, अधिकारियों को दिए निर्देश",
-    "summary": "उपमुख्यमंत्री केशव प्रसाद मौर्य ने जौनपुर में विकास कार्यों और जनकल्याणकारी योजनाओं की समीक्षा की।",
-    "content": "उपमुख्यमंत्री केशव प्रसाद मौर्य ने जौनपुर में विकास कार्यों और जनकल्याणकारी योजनाओं की समीक्षा की।",
-    "location": "जौनपुर",
-    "date": "25 Nov 2026, 08:07 AM",
-    "imageUrl": "https://www.jagranimages.com/images/2026/11/25/template/image/Untitled-Design---2026-11-25T200607.011-1795617371552.webp",
-    "sourceUrl": "https://www.jagran.com/uttar-pradesh/jaunpur-keshav-prasad-maurya-reviews-jaunpur-development-works-40448349.html",
-    "sourceName": "Dainik Jagran",
-    "isBreaking": false,
-    "id": "jaunpur-6768b074abce",
-    "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
-  },
-  {
-    "cityId": "jaunpur",
-    "cityName": "जौनपुर",
-    "title": "जौनपुर के दरी उद्योग को फिर मिलेगी रफ्तार, बुनकरों के फायदे के लिए प्रशासन बनाएगा कार्ययोजना",
-    "summary": "जौनपुर के पारंपरिक दरी उद्योग को पुनर्जीवित करने के लिए प्रशासन एक कार्ययोजना तैयार करेगा। यह योजना बुनकरों की समस्याओं का समाधान करेगी।",
-    "content": "जौनपुर के पारंपरिक दरी उद्योग को पुनर्जीवित करने के लिए प्रशासन एक कार्ययोजना तैयार करेगा। यह योजना बुनकरों की समस्याओं का समाधान करेगी।",
-    "location": "जौनपुर",
-    "date": "25 Nov 2026, 06:46 AM",
-    "imageUrl": "https://www.jagranimages.com/images/2026/11/25/template/image/jaunpur-news-1795612517709.webp",
-    "sourceUrl": "https://www.jagran.com/uttar-pradesh/jaunpur-jaunpur-dari-industry-revival-administration-plans-action-40448253.html",
-    "sourceName": "Dainik Jagran",
-    "isBreaking": false,
-    "id": "jaunpur-8d24521ff239",
-    "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
-  },
-  {
-    "cityId": "jaunpur",
-    "cityName": "जौनपुर",
-    "title": "केशव प्रसाद मौर्य जौनपुर में बोले - 'यूपी में भाजपा आएगी, सपा सैफई जाएगी'",
-    "summary": "उपमुख्यमंत्री केशव प्रसाद मौर्य ने जौनपुर में कहा कि उत्तर प्रदेश में तीसरी बार भाजपा की सरकार बनेगी और सपा सैफई जाएगी। उन्होंने अखिलेश यादव के पीडीए की नई परिभाषा पर भी कटाक्ष किया, उन्हें मतिभ्रम का शिकार बताया।",
-    "content": "उपमुख्यमंत्री केशव प्रसाद मौर्य ने जौनपुर में कहा कि उत्तर प्रदेश में तीसरी बार भाजपा की सरकार बनेगी और सपा सैफई जाएगी। उन्होंने अखिलेश यादव के पीडीए की नई परिभाषा पर भी कटाक्ष किया, उन्हें मतिभ्रम का शिकार बताया।",
-    "location": "जौनपुर",
-    "date": "25 Nov 2026, 06:31 AM",
-    "imageUrl": "https://www.jagranimages.com/images/2026/11/25/template/image/jpt-1795611586573.webp",
-    "sourceUrl": "https://www.jagran.com/uttar-pradesh/jaunpur-keshav-prasad-maurya-speaks-in-jaunpur-bjp-will-come-to-up-sp-will-go-40448243.html",
-    "sourceName": "Dainik Jagran",
-    "isBreaking": false,
-    "id": "jaunpur-7864f1508454",
-    "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
-  },
-  {
-    "cityId": "jaunpur",
-    "cityName": "जौनपुर",
-    "title": "जनसंचार एवं पत्रकारिता विभाग के आयोजन में बोले कुलपति - 'संविधान की भावना को आचरण में उतारें विद्यार्थी'",
-    "summary": "वीर बहादुर सिंह पूर्वांचल विश्वविद्यालय के कुलपति प्रो. राकेश कुमार सिंह ने कहा कि संविधान देश की एकता, अखंडता और लोकतांत्रिक मूल्यों का आधार है। उन्होंने विद्यार्थियों से अधिकारों के साथ कर्तव्यों को समझने और संवैधानिक मूल्यों को अपने आचरण में उतारने का आह्वान किया।",
-    "content": "वीर बहादुर सिंह पूर्वांचल विश्वविद्यालय के कुलपति प्रो. राकेश कुमार सिंह ने कहा कि संविधान देश की एकता, अखंडता और लोकतांत्रिक मूल्यों का आधार है। उन्होंने विद्यार्थियों से अधिकारों के साथ कर्तव्यों को समझने और संवैधानिक मूल्यों को अपने आचरण में उतारने का आह्वान किया।",
-    "location": "जौनपुर",
-    "date": "25 Nov 2026, 05:32 AM",
-    "imageUrl": "https://www.jagranimages.com/images/2026/11/25/template/image/vc-1795608052197.webp",
-    "sourceUrl": "https://www.jagran.com/uttar-pradesh/jaunpur-vice-chancellor-speaks-at-department-of-mass-communication-and-journalism-students-put-the-spirit-of-constitution-into-practice-40448149.html",
-    "sourceName": "Dainik Jagran",
-    "isBreaking": false,
-    "id": "jaunpur-4eba8dba2d63",
-    "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
-  },
-  {
-    "cityId": "jaunpur",
-    "cityName": "जौनपुर",
-    "title": "जौनपुर में अधूरे ढांचे में मेडिकल कॉलेज, विशेषज्ञ सेवाओं का भी इंतजार",
-    "summary": "जौनपुर के सिद्दीकपुर स्थित मेडिकल कॉलेज का भवन अधूरा है, जिससे विशेषज्ञ चिकित्सा सेवाओं और छात्रों के क्लीनिकल प्रशिक्षण पर असर पड़ रहा है। 519 करोड़ रुपये खर्च होने के बावजूद अस्पताल का मुख्य ढांचा अधूरा है, जिससे गंभीर मरीजों के उपचार और आइपीडी सेवाएं प्रभावित हो रही हैं, जबकि एमबीबीएस कक्षाएं चल रही हैं।",
-    "content": "जौनपुर के सिद्दीकपुर स्थित मेडिकल कॉलेज का भवन अधूरा है, जिससे विशेषज्ञ चिकित्सा सेवाओं और छात्रों के क्लीनिकल प्रशिक्षण पर असर पड़ रहा है। 519 करोड़ रुपये खर्च होने के बावजूद अस्पताल का मुख्य ढांचा अधूरा है, जिससे गंभीर मरीजों के उपचार और आइपीडी सेवाएं प्रभावित हो रही हैं, जबकि एमबीबीएस कक्षाएं चल रही हैं।",
-    "location": "जौनपुर",
-    "date": "25 Nov 2026, 05:19 AM",
-    "imageUrl": "https://www.jagranimages.com/images/2026/11/25/template/image/jpr-1795607161271.webp",
-    "sourceUrl": "https://www.jagran.com/uttar-pradesh/jaunpur-medical-college-in-unfinished-structure-in-jaunpur-specialist-services-40448124.html",
-    "sourceName": "Dainik Jagran",
-    "isBreaking": false,
-    "id": "jaunpur-f80bdca40c70",
-    "firstSeenAt": "2026-11-25T15:29:54+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
-  },
-  {
-    "cityId": "varanasi",
-    "cityName": "वाराणसी",
-    "title": "PHOTOS: पूनम की चांदनी भी शर्माई, जब देव दीपावली पर आलोकित हुआ काशी का सांस्कृतिक वैभव",
-    "summary": "शिव की नगरी काशी में देव दीपावली पर गंगा के 86 घाट 21 लाख दीपों से जगमगा उठे। आस्था, आध्यात्मिकता और आधुनिकता का अद्भुत संगम देखने लाखों श्रद्धालु और पर्यटक पहुंचे।",
-    "content": "शिव की नगरी काशी में देव दीपावली पर गंगा के 86 घाट 21 लाख दीपों से जगमगा उठे। आस्था, आध्यात्मिकता और आधुनिकता का अद्भुत संगम देखने लाखों श्रद्धालु और पर्यटक पहुंचे।",
-    "location": "वाराणसी",
-    "date": "25 Nov 2026, 07:01 AM",
-    "imageUrl": "https://www.jagranimages.com/images/2026/11/25/template/image/kashi-dev-1795567831750.webp",
-    "sourceUrl": "https://www.jagran.com/uttar-pradesh/varanasi-city-kashi-dev-deepawali-ganga-ghats-illuminated-with-21-lakh-diyas-40447555.html",
-    "sourceName": "Dainik Jagran",
-    "isBreaking": false,
-    "id": "varanasi-8fb002f03462",
-    "firstSeenAt": "2026-11-25T04:10:02+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
-  },
-  {
-    "cityId": "varanasi",
-    "cityName": "वाराणसी",
-    "title": "बरात आई, वरमाला हुई...फिर दूल्हे के हाथ में दुल्हन ने देखा कुछ ऐसा, तोड़ दी शादी",
-    "summary": "वाराणसी के करधना गांव में जयमाल के बाद दुल्हन ने दूल्हे की कटी उंगली देखकर शादी से इनकार कर दिया। जेवरात कम होने और उंगली की बात छिपाने पर बारात बैरंग लौट गई।",
-    "content": "वाराणसी के करधना गांव में जयमाल के बाद दुल्हन ने दूल्हे की कटी उंगली देखकर शादी से इनकार कर दिया। जेवरात कम होने और उंगली की बात छिपाने पर बारात बैरंग लौट गई।",
-    "location": "वाराणसी",
-    "date": "25 Nov 2026, 06:00 AM",
-    "imageUrl": "https://www.jagranimages.com/images/2026/11/24/article/image/07_05_2024-marriage_23712572-1795543960635.webp",
-    "sourceUrl": "https://www.jagran.com/uttar-pradesh/varanasi-city-varanasi-bride-calls-off-wedding-over-grooms-cut-finger-40447465.html",
-    "sourceName": "Dainik Jagran",
-    "isBreaking": false,
-    "id": "varanasi-c9e917433835",
-    "firstSeenAt": "2026-11-25T04:10:02+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
-  },
-  {
-    "cityId": "varanasi",
-    "cityName": "वाराणसी",
-    "title": "दीपों से दमकी काशी: 2100 ड्रोन से आसमान में दिखा शिव तांडव, पहली बार 51 घाटों पर भव्य महाआरती",
-    "summary": "दशाश्वमेध घाट पर 21 अर्चकों और 42 देव कन्याओं की महाआरती ने श्रद्धालुओं को भावविभोर किया।",
-    "content": "दशाश्वमेध घाट पर 21 अर्चकों और 42 देव कन्याओं की महाआरती ने श्रद्धालुओं को भावविभोर किया।",
-    "location": "वाराणसी",
-    "date": "25 Nov 2026, 06:29 AM",
-    "imageUrl": "",
-    "sourceUrl": "https://www.amarujala.com/photo-gallery/uttar-pradesh/varanasi/dev-deepawali-2-1-million-lamps-lit-in-kashi-shiva-tandava-displayed-in-sky-using-2-100-drones-in-varanasi-2026-11-24",
-    "sourceName": "Amar Ujala",
-    "isBreaking": false,
-    "id": "varanasi-d7a6b6bb6d3e",
-    "firstSeenAt": "2026-11-25T04:10:02+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
-  },
-  {
-    "cityId": "varanasi",
-    "cityName": "वाराणसी",
-    "title": "कोहरे ने थामी रफ्तार: पुणे- मुंबई की चार उड़ानें रद्द, 10 लेट; सवा तीन घंटे लेट पहुंची काशी विश्वनाथ एक्सप्रेस",
-    "summary": "लाल बहादुर शास्त्री अंतरराष्ट्रीय एयरपोर्ट पर 10 उड़ानें लेट और चार रद्द रहीं। लेट होने वाली सभी उड़ानें मुंबई की रहीं।",
-    "content": "लाल बहादुर शास्त्री अंतरराष्ट्रीय एयरपोर्ट पर 10 उड़ानें लेट और चार रद्द रहीं। लेट होने वाली सभी उड़ानें मुंबई की रहीं।",
-    "location": "वाराणसी",
-    "date": "25 Nov 2026, 05:33 AM",
-    "imageUrl": "",
-    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/varanasi/pune-mumbai-four-flight-cancelled-10-delayed-kashi-vishwanath-express-arrived-over-three-hour-late-in-varanasi-2026-11-24",
-    "sourceName": "Amar Ujala",
-    "isBreaking": false,
-    "id": "varanasi-55396fee5676",
-    "firstSeenAt": "2026-11-25T04:10:02+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
-  },
-  {
-    "cityId": "varanasi",
-    "cityName": "वाराणसी",
-    "title": "दीपों की रोशनी से नहाई काशी: 21 लाख दीये जले, 15 लाख से ज्यादा लोगों ने देखी देव दीपावली; घाटों पर उमड़ा सैलाब",
-    "summary": "दशाश्वमेध घाट पर गंगा आरती के साथ कारगिल युद्ध के बलिदानियों को श्रद्धांजलि अर्पित की गई।",
-    "content": "दशाश्वमेध घाट पर गंगा आरती के साथ कारगिल युद्ध के बलिदानियों को श्रद्धांजलि अर्पित की गई।",
-    "location": "वाराणसी",
-    "date": "25 Nov 2026, 05:25 AM",
-    "imageUrl": "",
-    "sourceUrl": "https://www.amarujala.com/uttar-pradesh/varanasi/dev-deepawali-in-varanasi-21-lakh-earthen-lamps-lit-over-15-lakh-people-witnessed-festival-2026-11-24",
-    "sourceName": "Amar Ujala",
-    "isBreaking": false,
-    "id": "varanasi-3279455b184a",
-    "firstSeenAt": "2026-11-25T04:10:02+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
-  },
-  {
-    "cityId": "varanasi",
-    "cityName": "वाराणसी",
-    "title": "सारनाथ में बुद्ध के पवित्र अस्थि अवशेषों की शोभायात्रा: श्रीलंकाई धुन के साथ धमेख स्तूप की परिक्रमा",
-    "summary": "सारनाथ के मूलगंध कुटी बौद्ध मंदिर के 95वें वार्षिकोत्सव पर भगवान बुद्ध के पवित्र अस्थि अवशेषों की भव्य शोभायात्रा निकाली गई। श्रीलंकाई वाद्य यंत्रों और कैंडियन नृत्य के साथ हजारों बौद्ध अनुयायियों ने धमेख स्तूप की परिक्रमा कर श्रद्धा अर्पित की।",
-    "content": "सारनाथ के मूलगंध कुटी बौद्ध मंदिर के 95वें वार्षिकोत्सव पर भगवान बुद्ध के पवित्र अस्थि अवशेषों की भव्य शोभायात्रा निकाली गई। श्रीलंकाई वाद्य यंत्रों और कैंडियन नृत्य के साथ हजारों बौद्ध अनुयायियों ने धमेख स्तूप की परिक्रमा कर श्रद्धा अर्पित की।",
-    "location": "वाराणसी",
-    "date": "24 Nov 2026, 10:17 AM",
-    "imageUrl": "https://www.jagranimages.com/images/2026/11/24/template/image/Untitled-Design---2026-11-24T221341.390-1795538637243.webp",
-    "sourceUrl": "https://www.jagran.com/uttar-pradesh/varanasi-city-sarnath-buddha-relics-procession-dhamek-stupa-circumambulation-40447393.html",
-    "sourceName": "Dainik Jagran",
-    "isBreaking": false,
-    "id": "varanasi-b6457ada90dd",
-    "firstSeenAt": "2026-11-24T21:06:48+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
-  },
-  {
-    "cityId": "varanasi",
-    "cityName": "वाराणसी",
-    "title": "काशी के आसमान में दिखा तकनीक का आसमानी तिलिस्म, कलाकृतियों ने मोहा मन",
-    "summary": "देव दीपावली के अवसर पर वाराणसी में गंगा तट पर 2100 'मेड इन इंडिया' ड्रोनों का भव्य प्रदर्शन हुआ। इन ड्रोनों ने डमरू, राम मंदिर, शिवजी और प्रमुख हस्तियों की आकृतियाँ बनाकर लाखों दर्शकों को मंत्रमुग्ध कर दिया।",
-    "content": "देव दीपावली के अवसर पर वाराणसी में गंगा तट पर 2100 'मेड इन इंडिया' ड्रोनों का भव्य प्रदर्शन हुआ। इन ड्रोनों ने डमरू, राम मंदिर, शिवजी और प्रमुख हस्तियों की आकृतियाँ बनाकर लाखों दर्शकों को मंत्रमुग्ध कर दिया।",
-    "location": "वाराणसी",
-    "date": "24 Nov 2026, 09:07 AM",
-    "imageUrl": "https://www.jagranimages.com/images/2026/11/24/template/image/reel-1795534582483.webp",
-    "sourceUrl": "https://www.jagran.com/uttar-pradesh/varanasi-city-heavenly-magic-of-technology-seen-in-the-sky-of-kashi-artworks-fascinate-40447323.html",
-    "sourceName": "Dainik Jagran",
-    "isBreaking": false,
-    "id": "varanasi-da2faec09866",
-    "firstSeenAt": "2026-11-24T21:06:48+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
-  },
-  {
-    "cityId": "varanasi",
-    "cityName": "वाराणसी",
-    "title": "देव दीपावली पर दीपों के महासागर में उतरी देवत्व की आभा, काशी में साकार हुआ स्वर्ग",
-    "summary": "काशी में देव दीपावली का महापर्व 21 लाख दीपों से जगमगा उठा, जहां गंगा के घाटों पर आस्था और आध्यात्मिकता का अद्भुत संगम देखने को मिला। लाखों श्रद्धालुओं और पर्यटकों ने इस स्वर्गीय छटा का अनुभव किया, जिसमें लेजर शो, ड्रोन प्रदर्शन और देशभक्ति संदेशों ने उत्सव को और भव्य बना दिया।",
-    "content": "काशी में देव दीपावली का महापर्व 21 लाख दीपों से जगमगा उठा, जहां गंगा के घाटों पर आस्था और आध्यात्मिकता का अद्भुत संगम देखने को मिला। लाखों श्रद्धालुओं और पर्यटकों ने इस स्वर्गीय छटा का अनुभव किया, जिसमें लेजर शो, ड्रोन प्रदर्शन और देशभक्ति संदेशों ने उत्सव को और भव्य बना दिया।",
-    "location": "वाराणसी",
-    "date": "24 Nov 2026, 08:53 AM",
-    "imageUrl": "https://www.jagranimages.com/images/2026/11/24/template/image/dev11-1795533451380.webp",
-    "sourceUrl": "https://www.jagran.com/uttar-pradesh/varanasi-city-the-aura-of-northern-divinity-in-the-ocean-of-lamps-on-dev-diwali-heaven-realized-in-kashi-40447307.html",
-    "sourceName": "Dainik Jagran",
-    "isBreaking": false,
-    "id": "varanasi-2f6d223c3efa",
-    "firstSeenAt": "2026-11-24T21:06:48+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
-  },
-  {
-    "cityId": "varanasi",
-    "cityName": "वाराणसी",
-    "title": "देव दीपावली पर काशी व‍िश्‍वनाथ मंद‍िर की तस्‍वीरें हुईं वायरल, मन मोह लेगा काशी का नजारा",
-    "summary": "देव दीपावली पर काशी विश्वनाथ मंदिर में भव्य सजावट की गई, जहां सुबह से ही भक्तों की भीड़ उमड़ी। मंदिर परिसर, गंगा द्वार और घाटों को फूलों, रंगीन लाइटों और दीपों से मनमोहक रूप से सजाया गया, ड्रोन से भी अद्भुत दृश्य दिखे।",
-    "content": "देव दीपावली पर काशी विश्वनाथ मंदिर में भव्य सजावट की गई, जहां सुबह से ही भक्तों की भीड़ उमड़ी। मंदिर परिसर, गंगा द्वार और घाटों को फूलों, रंगीन लाइटों और दीपों से मनमोहक रूप से सजाया गया, ड्रोन से भी अद्भुत दृश्य दिखे।",
-    "location": "वाराणसी",
-    "date": "24 Nov 2026, 07:34 AM",
-    "imageUrl": "https://www.jagranimages.com/images/2026/11/24/template/image/kashi1-1795527308811.webp",
-    "sourceUrl": "https://www.jagran.com/uttar-pradesh/varanasi-city-kashi-vishwanath-temple-dazzles-on-dev-deepawali-in-varanasi-40447202.html",
-    "sourceName": "Dainik Jagran",
-    "isBreaking": false,
-    "id": "varanasi-a7c2f718032c",
-    "firstSeenAt": "2026-11-24T21:06:48+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
-  },
-  {
-    "cityId": "varanasi",
-    "cityName": "वाराणसी",
-    "title": "देव दीपावली पर मोहन सराय तालाब पर साउंड एंड लेजर शो का आयोजन",
-    "summary": "आराजी लाइन के मोहनसराय स्थित दुर्गा माता मंदिर के पास तालाब पर देव दीपावली पर दीपोत्सव, साउंड एंड लेजर शो और आतिशबाजी का आयोजन किया गया। इस दौरान 5100 दीप जलाए गए, जिससे पूरा क्षेत्र जगमगा उठा और श्रद्धालुओं ने गंगा आरती का आनंद लिया।",
-    "content": "आराजी लाइन के मोहनसराय स्थित दुर्गा माता मंदिर के पास तालाब पर देव दीपावली पर दीपोत्सव, साउंड एंड लेजर शो और आतिशबाजी का आयोजन किया गया। इस दौरान 5100 दीप जलाए गए, जिससे पूरा क्षेत्र जगमगा उठा और श्रद्धालुओं ने गंगा आरती का आनंद लिया।",
-    "location": "वाराणसी",
-    "date": "24 Nov 2026, 06:50 AM",
-    "imageUrl": "https://www.jagranimages.com/images/2026/11/24/template/image/laser-1795526288367.webp",
-    "sourceUrl": "https://www.jagran.com/uttar-pradesh/varanasi-city-sound-and-laser-show-organized-at-mohan-sarai-lake-on-dev-diwali-40447178.html",
-    "sourceName": "Dainik Jagran",
-    "isBreaking": false,
-    "id": "varanasi-4e870ddae249",
-    "firstSeenAt": "2026-11-24T21:06:48+00:00",
-    "updatedAt": "2026-11-29T19:10:17+00:00"
+    "updatedAt": "2026-11-30T01:54:19+00:00"
   }
 ]
