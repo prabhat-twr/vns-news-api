@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T14:13:20+05:30",
+  "generated_at": "2026-12-02T20:48:29+05:30",
   "location": {
     "name": "Varanasi, Uttar Pradesh, India",
     "lat": 25.3176,
     "lng": 82.9739
   },
   "window": {
-    "start": "2026-12-01",
-    "end": "2027-01-14"
+    "start": "2026-12-02",
+    "end": "2027-01-15"
   },
   "calculation_method": "Drik Ganita (JPL DE421 ephemeris, Lahiri ayanamsa)",
   "observances": [
@@ -203,6 +203,19 @@
       "paksha": "Shukla",
       "month": "Pausha",
       "description": "Monthly Ganesha vrat.",
+      "date_confidence": "calculated",
+      "source_url": null
+    },
+    {
+      "id": "makar-sankranti-2027-01-15",
+      "name": "Makar Sankranti",
+      "name_hi": "मकर संक्रांति",
+      "type": "tyohar",
+      "date": "2027-01-15",
+      "tithi": "",
+      "paksha": "",
+      "month": "",
+      "description": "The Sun enters Capricorn; khichdi daan and Ganga snan.",
       "date_confidence": "calculated",
       "source_url": null
     }
