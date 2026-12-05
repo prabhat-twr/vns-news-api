@@ -1,29 +1,16 @@
 {
-  "generated_at": "2026-12-04T01:27:40+05:30",
+  "generated_at": "2026-12-05T06:50:23+05:30",
   "location": {
     "name": "Varanasi, Uttar Pradesh, India",
     "lat": 25.3176,
     "lng": 82.9739
   },
   "window": {
-    "start": "2026-12-04",
-    "end": "2027-01-17"
+    "start": "2026-12-05",
+    "end": "2027-01-18"
   },
   "calculation_method": "Drik Ganita (JPL DE421 ephemeris, Lahiri ayanamsa)",
   "observances": [
-    {
-      "id": "utpanna-ekadashi-2026-12-04",
-      "name": "Utpanna Ekadashi",
-      "name_hi": "उत्पन्ना एकादशी",
-      "type": "vrat",
-      "date": "2026-12-04",
-      "tithi": "Ekadashi",
-      "paksha": "Krishna",
-      "month": "Margashirsha",
-      "description": "Ekadashi fast dedicated to Lord Vishnu.",
-      "date_confidence": "calculated",
-      "source_url": null
-    },
     {
       "id": "ravi-pradosh-vrat-2026-12-06",
       "name": "Ravi Pradosh Vrat",
