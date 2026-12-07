@@ -1,29 +1,16 @@
 {
-  "generated_at": "2026-12-06T06:02:40+05:30",
+  "generated_at": "2026-12-07T06:06:49+05:30",
   "location": {
     "name": "Varanasi, Uttar Pradesh, India",
     "lat": 25.3176,
     "lng": 82.9739
   },
   "window": {
-    "start": "2026-12-06",
-    "end": "2027-01-19"
+    "start": "2026-12-07",
+    "end": "2027-01-20"
   },
   "calculation_method": "Drik Ganita (JPL DE421 ephemeris, Lahiri ayanamsa)",
   "observances": [
-    {
-      "id": "ravi-pradosh-vrat-2026-12-06",
-      "name": "Ravi Pradosh Vrat",
-      "name_hi": "रवि प्रदोष व्रत",
-      "type": "vrat",
-      "date": "2026-12-06",
-      "tithi": "Trayodashi",
-      "paksha": "Krishna",
-      "month": "Margashirsha",
-      "description": "Evening worship of Shiva during pradosh kaal.",
-      "date_confidence": "calculated",
-      "source_url": null
-    },
     {
       "id": "masik-shivaratri-2026-12-07",
       "name": "Masik Shivaratri",
@@ -216,6 +203,19 @@
       "paksha": "Shukla",
       "month": "Pausha",
       "description": "Ekadashi fast dedicated to Lord Vishnu.",
+      "date_confidence": "calculated",
+      "source_url": null
+    },
+    {
+      "id": "budh-pradosh-vrat-2027-01-20",
+      "name": "Budh Pradosh Vrat",
+      "name_hi": "बुध प्रदोष व्रत",
+      "type": "vrat",
+      "date": "2027-01-20",
+      "tithi": "Trayodashi",
+      "paksha": "Shukla",
+      "month": "Pausha",
+      "description": "Evening worship of Shiva during pradosh kaal.",
       "date_confidence": "calculated",
       "source_url": null
     }
