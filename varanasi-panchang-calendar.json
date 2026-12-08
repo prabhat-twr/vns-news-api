@@ -1,29 +1,16 @@
 {
-  "generated_at": "2026-12-07T06:06:49+05:30",
+  "generated_at": "2026-12-08T11:46:00+05:30",
   "location": {
     "name": "Varanasi, Uttar Pradesh, India",
     "lat": 25.3176,
     "lng": 82.9739
   },
   "window": {
-    "start": "2026-12-07",
-    "end": "2027-01-20"
+    "start": "2026-12-08",
+    "end": "2027-01-21"
   },
   "calculation_method": "Drik Ganita (JPL DE421 ephemeris, Lahiri ayanamsa)",
   "observances": [
-    {
-      "id": "masik-shivaratri-2026-12-07",
-      "name": "Masik Shivaratri",
-      "name_hi": "मासिक शिवरात्रि",
-      "type": "vrat",
-      "date": "2026-12-07",
-      "tithi": "Chaturdashi",
-      "paksha": "Krishna",
-      "month": "Margashirsha",
-      "description": "Monthly night of Shiva.",
-      "date_confidence": "calculated",
-      "source_url": null
-    },
     {
       "id": "margashirsha-amavasya-2026-12-08",
       "name": "Margashirsha Amavasya",
