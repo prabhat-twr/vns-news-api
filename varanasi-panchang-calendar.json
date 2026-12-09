@@ -1,29 +1,16 @@
 {
-  "generated_at": "2026-12-08T11:46:00+05:30",
+  "generated_at": "2026-12-09T09:25:53+05:30",
   "location": {
     "name": "Varanasi, Uttar Pradesh, India",
     "lat": 25.3176,
     "lng": 82.9739
   },
   "window": {
-    "start": "2026-12-08",
-    "end": "2027-01-21"
+    "start": "2026-12-09",
+    "end": "2027-01-22"
   },
   "calculation_method": "Drik Ganita (JPL DE421 ephemeris, Lahiri ayanamsa)",
   "observances": [
-    {
-      "id": "margashirsha-amavasya-2026-12-08",
-      "name": "Margashirsha Amavasya",
-      "name_hi": "मार्गशीर्ष अमावस्या",
-      "type": "vrat",
-      "date": "2026-12-08",
-      "tithi": "Amavasya",
-      "paksha": "Krishna",
-      "month": "Margashirsha",
-      "description": "New moon; day for tarpan and Ganga snan.",
-      "date_confidence": "calculated",
-      "source_url": null
-    },
     {
       "id": "vinayaka-chaturthi-2026-12-13",
       "name": "Vinayaka Chaturthi",
@@ -203,6 +190,19 @@
       "paksha": "Shukla",
       "month": "Pausha",
       "description": "Evening worship of Shiva during pradosh kaal.",
+      "date_confidence": "calculated",
+      "source_url": null
+    },
+    {
+      "id": "pausha-purnima-vrat-2027-01-22",
+      "name": "Pausha Purnima Vrat",
+      "name_hi": "पौष पूर्णिमा व्रत",
+      "type": "vrat",
+      "date": "2027-01-22",
+      "tithi": "Purnima",
+      "paksha": "Shukla",
+      "month": "Pausha",
+      "description": "Full-moon fast; Satyanarayan puja is common.",
       "date_confidence": "calculated",
       "source_url": null
     }
