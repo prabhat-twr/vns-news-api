@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T09:25:53+05:30",
-  "date": "2026-12-09",
+  "generated_at": "2026-12-10T13:24:13+05:30",
+  "date": "2026-12-10",
   "location": {
     "name": "Varanasi, Uttar Pradesh, India",
     "lat": 25.3176,
     "lng": 82.9739
   },
-  "vara": "Wednesday (Budhavara)",
-  "vara_hi": "बुधवार",
+  "vara": "Thursday (Guruvara)",
+  "vara_hi": "गुरुवार",
   "lunar_month": {
     "purnimanta": "Margashirsha",
     "purnimanta_hi": "मार्गशीर्ष",
@@ -19,64 +19,75 @@
       "name": "Pratipada",
       "name_hi": "प्रतिपदा",
       "paksha": "Shukla",
+      "ends_at": "2026-12-10T08:46:00+05:30"
+    },
+    {
+      "name": "Dwitiya",
+      "name_hi": "द्वितीया",
+      "paksha": "Shukla",
       "ends_at": null
     }
   ],
   "nakshatra": [
     {
-      "name": "Jyeshtha",
-      "name_hi": "ज्येष्ठा",
-      "ends_at": "2026-12-09T21:00:00+05:30"
-    },
-    {
       "name": "Mula",
       "name_hi": "मूल",
+      "ends_at": "2026-12-10T23:58:00+05:30"
+    },
+    {
+      "name": "Purva Ashadha",
+      "name_hi": "पूर्वाषाढ़ा",
       "ends_at": null
     }
   ],
   "yoga": [
     {
-      "name": "Dhriti",
-      "name_hi": "धृति",
-      "ends_at": "2026-12-09T08:39:00+05:30"
-    },
-    {
       "name": "Shula",
       "name_hi": "शूल",
+      "ends_at": "2026-12-10T09:24:00+05:30"
+    },
+    {
+      "name": "Ganda",
+      "name_hi": "गण्ड",
       "ends_at": null
     }
   ],
   "karana": [
     {
-      "name": "Kimstughna",
-      "name_hi": "किंस्तुघ्न",
-      "ends_at": "2026-12-09T19:32:00+05:30"
-    },
-    {
       "name": "Bava",
       "name_hi": "बव",
+      "ends_at": "2026-12-10T08:46:00+05:30"
+    },
+    {
+      "name": "Balava",
+      "name_hi": "बालव",
+      "ends_at": "2026-12-10T22:03:00+05:30"
+    },
+    {
+      "name": "Kaulava",
+      "name_hi": "कौलव",
       "ends_at": null
     }
   ],
-  "sunrise": "2026-12-09T06:32:00+05:30",
-  "sunset": "2026-12-09T17:08:00+05:30",
-  "moonrise": "2026-12-09T06:46:00+05:30",
-  "moonset": "2026-12-09T17:12:00+05:30",
+  "sunrise": "2026-12-10T06:32:00+05:30",
+  "sunset": "2026-12-10T17:08:00+05:30",
+  "moonrise": "2026-12-10T07:37:00+05:30",
+  "moonset": "2026-12-10T18:05:00+05:30",
   "rahu_kaal": {
-    "start": "2026-12-09T11:50:00+05:30",
-    "end": "2026-12-09T13:09:00+05:30"
+    "start": "2026-12-10T13:10:00+05:30",
+    "end": "2026-12-10T14:29:00+05:30"
   },
   "yamaganda_kaal": {
-    "start": "2026-12-09T07:51:00+05:30",
-    "end": "2026-12-09T09:11:00+05:30"
+    "start": "2026-12-10T06:32:00+05:30",
+    "end": "2026-12-10T07:52:00+05:30"
   },
   "gulika_kaal": {
-    "start": "2026-12-09T10:30:00+05:30",
-    "end": "2026-12-09T11:50:00+05:30"
+    "start": "2026-12-10T09:11:00+05:30",
+    "end": "2026-12-10T10:31:00+05:30"
   },
   "abhijit_muhurat": {
-    "start": "2026-12-09T11:29:00+05:30",
-    "end": "2026-12-09T12:11:00+05:30"
+    "start": "2026-12-10T11:29:00+05:30",
+    "end": "2026-12-10T12:11:00+05:30"
   },
   "festivals_and_vrats": [],
   "calculation_method": "Drik Ganita (JPL DE421 ephemeris, Lahiri ayanamsa)",
