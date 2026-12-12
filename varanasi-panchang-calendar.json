@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T14:55:59+05:30",
+  "generated_at": "2026-12-12T15:24:36+05:30",
   "location": {
     "name": "Varanasi, Uttar Pradesh, India",
     "lat": 25.3176,
     "lng": 82.9739
   },
   "window": {
-    "start": "2026-12-11",
-    "end": "2027-01-24"
+    "start": "2026-12-12",
+    "end": "2027-01-25"
   },
   "calculation_method": "Drik Ganita (JPL DE421 ephemeris, Lahiri ayanamsa)",
   "observances": [
@@ -203,6 +203,19 @@
       "paksha": "Shukla",
       "month": "Pausha",
       "description": "Full-moon fast; Satyanarayan puja is common.",
+      "date_confidence": "calculated",
+      "source_url": null
+    },
+    {
+      "id": "sankashti-chaturthi-2027-01-25",
+      "name": "Sankashti Chaturthi",
+      "name_hi": "संकष्टी चतुर्थी",
+      "type": "vrat",
+      "date": "2027-01-25",
+      "tithi": "Chaturthi",
+      "paksha": "Krishna",
+      "month": "Magha",
+      "description": "Ganesha fast broken at moonrise.",
       "date_confidence": "calculated",
       "source_url": null
     }
