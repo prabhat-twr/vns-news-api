@@ -116,6 +116,10 @@ fun HomeScreen(vm: FeedViewModel, actions: AppActions) {
             }
         }
 
+        // Varanasi Shorts from the last week
+        Spacer(Modifier.height(4.dp))
+        ShortsRow(vm)
+
         // Local pulse strip
         Row(
             Modifier

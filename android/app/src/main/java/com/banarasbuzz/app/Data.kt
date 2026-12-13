@@ -43,6 +43,17 @@ data class EventItem(
     val approximateDate: Boolean,
 )
 
+/** A YouTube Short about Varanasi (shorts.json, refreshed every 4 hours by the fetch-shorts workflow). */
+data class ShortVideo(
+    val id: String,
+    val title: String,
+    val channel: String,
+    val thumbnail: String?,
+    val durationSec: Int,
+    val views: Long,
+    val publishedMillis: Long,
+)
+
 /** One tithi / nakshatra / yoga / karana entry. `endsAt` is 0 when it runs past the day. */
 data class Anga(val name: String, val paksha: String?, val endsAt: Long, val nameHi: String? = null)
 
@@ -92,6 +103,8 @@ data class Feed(
     val observances: List<Observance> = emptyList(),
     /** Daily panchang for today and the next 7 days (varanasi-panchang-days.json), by date. */
     val nextDays: Map<String, Panchang> = emptyMap(),
+    /** Varanasi Shorts from the last 7 days, newest first. */
+    val shorts: List<ShortVideo> = emptyList(),
     val offline: Boolean = false,
 )
 
@@ -168,6 +181,30 @@ private fun parseEvents(text: String?): List<EventItem> {
         // Ignore malformed file.
     }
     return out
+}
+
+internal fun parseShorts(text: String?): List<ShortVideo> {
+    if (text == null) return emptyList()
+    return try {
+        val arr = JSONObject(text).optJSONArray("shorts") ?: return emptyList()
+        val seen = HashSet<String>()
+        (0 until arr.length()).mapNotNull { i ->
+            val o = arr.optJSONObject(i) ?: return@mapNotNull null
+            val id = o.str("id") ?: return@mapNotNull null
+            if (!seen.add(id)) return@mapNotNull null
+            ShortVideo(
+                id = id,
+                title = o.str("title") ?: "",
+                channel = o.str("channel") ?: "",
+                thumbnail = o.str("thumbnail"),
+                durationSec = o.optInt("durationSec", 0),
+                views = o.optLong("views", 0L),
+                publishedMillis = parseMillis(o.str("publishedAt")),
+            )
+        }.sortedByDescending { it.publishedMillis }
+    } catch (e: Exception) {
+        emptyList()
+    }
 }
 
 private fun parseAngas(arr: JSONArray?): List<Anga> {
@@ -393,5 +430,6 @@ internal fun assembleFeed(fetch: (String) -> String?): Feed {
         panchang = panchang,
         observances = observances,
         nextDays = nextDays,
+        shorts = parseShorts(fetch("shorts.json")),
     )
 }

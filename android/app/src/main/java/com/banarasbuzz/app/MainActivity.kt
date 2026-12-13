@@ -114,6 +114,9 @@ class FeedViewModel @JvmOverloads constructor(
     /** Vrat and tyohar: the whole year when loaded, else the next 45 days. */
     fun allObservances(): List<Observance> = year?.observances ?: feed.observances
 
+    /** Index into feed.shorts of the Short playing full screen; null when the player is closed. */
+    var playingShort by mutableStateOf<Int?>(null)
+
     /** City picked in "My City Settings" — a cityId from news.json. */
     var city by mutableStateOf("varanasi")
 
@@ -295,6 +298,17 @@ fun BuzzApp(vm: FeedViewModel = viewModel(), startRoute: Route = Route.HOME) {
                         Route.YEAR -> YearScreen(vm, actions)
                     }
                 }
+            }
+        }
+
+        // Reels-style Shorts player over everything, tab bar and system bars hidden.
+        vm.playingShort?.let { start ->
+            if (vm.feed.shorts.isNotEmpty()) {
+                ShortsPlayer(
+                    shorts = vm.feed.shorts,
+                    startIndex = start.coerceIn(0, vm.feed.shorts.lastIndex),
+                    onClose = { vm.playingShort = null },
+                )
             }
         }
 

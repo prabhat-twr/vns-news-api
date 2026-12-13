@@ -1,0 +1,52 @@
+package com.banarasbuzz.app
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ShortsTest {
+    private val json = """
+        {"updatedAt":"2026-12-13T19:16:08Z","shorts":[
+          {"id":"old1","title":"Ghat","channel":"A","publishedAt":"2026-12-10T05:00:00Z","durationSec":30,"views":1500,"thumbnail":"https://i.ytimg.com/vi/old1/hq.jpg"},
+          {"id":"new1","title":"Aarti","channel":"B","publishedAt":"2026-12-13T05:00:00Z","durationSec":12,"views":0},
+          {"id":"new1","title":"duplicate","channel":"B","publishedAt":"2026-12-13T05:00:00Z"},
+          {"title":"no id"}
+        ]}
+    """.trimIndent()
+
+    @Test
+    fun parsesNewestFirstWithoutDuplicates() {
+        val shorts = parseShorts(json)
+        assertEquals(listOf("new1", "old1"), shorts.map { it.id })
+        assertEquals(1500L, shorts[1].views)
+        assertTrue(shorts[0].publishedMillis > shorts[1].publishedMillis)
+    }
+
+    @Test
+    fun badOrMissingFileGivesEmptyList() {
+        assertTrue(parseShorts(null).isEmpty())
+        assertTrue(parseShorts("not json").isEmpty())
+    }
+
+    @Test
+    fun feedPicksUpShortsFile() {
+        val feed = assembleFeed { name -> if (name == "shorts.json") json else null }
+        assertEquals(2, feed.shorts.size)
+    }
+
+    @Test
+    fun embedKeepsOnlySafeIdCharacters() {
+        val html = embedHtml("abc_-1\"><script>")
+        assertTrue(html.contains("embed/abc_-1script?"))
+        assertFalse(html.contains("abc_-1\"><script>"))
+        assertTrue(html.contains("controls=0"))
+    }
+
+    @Test
+    fun compactViewCounts() {
+        assertEquals("950", compactViews(950))
+        assertEquals("1.5K", compactViews(1500))
+        assertEquals("2M", compactViews(2_000_000))
+    }
+}
