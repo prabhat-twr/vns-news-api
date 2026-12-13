@@ -167,6 +167,19 @@ private tailrec fun Context.findActivity(): Activity? = when (this) {
     else -> null
 }
 
+/** Hides the status and navigation bars while on screen (a swipe from the edge shows them briefly). */
+@Composable
+fun ImmersiveMode() {
+    val context = LocalContext.current
+    DisposableEffect(Unit) {
+        val window = context.findActivity()?.window
+        val controller = window?.let { WindowCompat.getInsetsController(it, it.decorView) }
+        controller?.systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+        controller?.hide(WindowInsetsCompat.Type.systemBars())
+        onDispose { controller?.show(WindowInsetsCompat.Type.systemBars()) }
+    }
+}
+
 /**
  * Reels-style player: edge to edge with the status and navigation bars hidden, one Short per
  * screen, swipe up for the next. Title, channel and actions sit over the video like Instagram Reels.
@@ -177,14 +190,7 @@ fun ShortsPlayer(shorts: List<ShortVideo>, startIndex: Int, onClose: () -> Unit)
     val pager = rememberPagerState(initialPage = startIndex) { shorts.size }
     BackHandler(onBack = onClose)
 
-    // Immersive: hide the system bars while the reels are open (swipe from the edge shows them briefly).
-    DisposableEffect(Unit) {
-        val window = context.findActivity()?.window
-        val controller = window?.let { WindowCompat.getInsetsController(it, it.decorView) }
-        controller?.systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
-        controller?.hide(WindowInsetsCompat.Type.systemBars())
-        onDispose { controller?.show(WindowInsetsCompat.Type.systemBars()) }
-    }
+    ImmersiveMode()
 
     Box(
         Modifier
@@ -408,12 +414,19 @@ internal fun embedHtml(videoId: String): String {
         <!DOCTYPE html><html><head>
         <meta name="viewport" content="width=device-width,initial-scale=1">
         <style>html,body{margin:0;width:100%;height:100%;background:transparent;overflow:hidden}
-        iframe{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);border:0;
-          width:max(100vw,56.25vh);height:max(100vh,177.78vw)}</style>
+        iframe{position:fixed;left:0;top:0;width:100%;height:100%;border:0}</style>
         </head><body>
         <iframe id="p" src="$src" allow="autoplay; encrypted-media"
           referrerpolicy="strict-origin-when-cross-origin"></iframe>
         <script>
+        // Cover the screen at 9:16. Sized in JS because the WebView can report a 0 height when
+        // the page first loads, which made CSS vh units put the video in the top half only.
+        var f=document.getElementById('p');
+        function fit(){var w=window.innerWidth,h=window.innerHeight;if(!w||!h)return;
+          var vw=Math.max(w,h*9/16),vh=Math.max(h,w*16/9);
+          f.style.width=vw+'px';f.style.height=vh+'px';
+          f.style.left=((w-vw)/2)+'px';f.style.top=((h-vh)/2)+'px';}
+        window.addEventListener('resize',fit);fit();setTimeout(fit,300);setTimeout(fit,1200);
         function setPaused(p){document.getElementById('p').contentWindow.postMessage(
           JSON.stringify({event:'command',func:p?'pauseVideo':'playVideo',args:[]}),'*');}
         </script>

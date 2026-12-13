@@ -117,6 +117,9 @@ class FeedViewModel @JvmOverloads constructor(
     /** Index into feed.shorts of the Short playing full screen; null when the player is closed. */
     var playingShort by mutableStateOf<Int?>(null)
 
+    /** Index into varanasiNews(feed.news) shown in the vertical news view; null when closed. */
+    var newsReel by mutableStateOf<Int?>(null)
+
     /** City picked in "My City Settings" — a cityId from news.json. */
     var city by mutableStateOf("varanasi")
 
@@ -298,6 +301,19 @@ fun BuzzApp(vm: FeedViewModel = viewModel(), startRoute: Route = Route.HOME) {
                         Route.YEAR -> YearScreen(vm, actions)
                     }
                 }
+            }
+        }
+
+        // Vertical (swipe) Varanasi news, full screen.
+        vm.newsReel?.let { start ->
+            val list = varanasiNews(vm.feed.news)
+            if (list.isNotEmpty()) {
+                NewsReels(
+                    news = list,
+                    startIndex = start.coerceIn(0, list.lastIndex),
+                    actions = actions,
+                    onClose = { vm.newsReel = null },
+                )
             }
         }
 

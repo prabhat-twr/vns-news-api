@@ -50,3 +50,14 @@ class ShortsTest {
         assertEquals("2M", compactViews(2_000_000))
     }
 }
+
+class NewsReelsTest {
+    private fun item(id: String, city: String, t: Long) =
+        NewsItem(id, "t$id", "", city, city, "", null, null, "", false, t)
+
+    @Test
+    fun onlyVaranasiNewestFirst() {
+        val list = varanasiNews(listOf(item("a", "varanasi", 1), item("b", "prayagraj", 5), item("c", "varanasi", 9)))
+        assertEquals(listOf("c", "a"), list.map { it.id })
+    }
+}

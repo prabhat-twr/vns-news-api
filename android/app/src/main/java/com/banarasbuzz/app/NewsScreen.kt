@@ -69,6 +69,11 @@ fun NewsScreen(vm: FeedViewModel, actions: AppActions) {
 
     Column(Modifier.fillMaxSize()) {
         ScreenHeader("Top News", onBack = actions.back) {
+            if (varanasiNews(vm.feed.news).isNotEmpty()) {
+                IconButton(onClick = { vm.newsReel = 0 }) {
+                    Text("📲", fontSize = 20.sp)
+                }
+            }
             IconButton(onClick = { searching = !searching; if (!searching) query = "" }) {
                 Icon(if (searching) Icons.Filled.Close else Icons.Filled.Search, contentDescription = "खोजें", tint = BB.Ink)
             }

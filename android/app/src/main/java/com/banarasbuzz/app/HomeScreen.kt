@@ -144,6 +144,14 @@ fun HomeScreen(vm: FeedViewModel, actions: AppActions) {
             Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null, tint = BB.Saffron)
         }
 
+        // Vertical swipe view of Varanasi news
+        if (varanasiNews(feed.news).isNotEmpty()) {
+            NewsReelsButton(
+                onClick = { vm.newsReel = 0 },
+                modifier = Modifier.padding(start = 16.dp, end = 16.dp, bottom = 6.dp),
+            )
+        }
+
         // Today's top five headlines
         val top = feed.news.take(5)
         if (top.isNotEmpty()) {
