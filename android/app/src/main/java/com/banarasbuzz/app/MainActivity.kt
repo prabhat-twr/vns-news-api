@@ -165,7 +165,7 @@ class FeedViewModel @JvmOverloads constructor(
         .distinctBy { it.first }
 }
 
-enum class Route { HOME, NEWS, PANCHANG, EXPLORE, MORE, EVENTS, BUSINESS, COMMUNITY, YEAR }
+enum class Route { HOME, NEWS, PANCHANG, EXPLORE, MORE, EVENTS, BUSINESS, COMMUNITY, YEAR, ASSISTANT }
 
 private data class Tab(val route: Route, val label: String, val icon: ImageVector)
 
@@ -182,6 +182,7 @@ private val tabRoutes = tabs.map { it.route }.toSet()
 private fun Route.tab(): Route = when (this) {
     Route.EVENTS, Route.BUSINESS, Route.COMMUNITY -> Route.EXPLORE
     Route.YEAR -> Route.PANCHANG
+    Route.ASSISTANT -> Route.HOME
     else -> this
 }
 
@@ -295,6 +296,7 @@ fun BuzzApp(vm: FeedViewModel = viewModel(), startRoute: Route = Route.HOME) {
                         Route.PANCHANG -> PanchangScreen(vm, actions)
                         Route.EXPLORE -> ExploreScreen(vm, actions)
                         Route.MORE -> MoreScreen(vm, actions)
+                        Route.ASSISTANT -> AssistantScreen(vm, actions)
                         Route.EVENTS -> EventsScreen(vm, actions)
                         Route.BUSINESS -> BusinessScreen(vm, actions)
                         Route.COMMUNITY -> CommunityScreen(vm, actions)

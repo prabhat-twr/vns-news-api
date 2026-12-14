@@ -116,6 +116,12 @@ fun HomeScreen(vm: FeedViewModel, actions: AppActions) {
             }
         }
 
+        // Gemini assistant
+        AssistantBanner(
+            onClick = { actions.go(Route.ASSISTANT) },
+            modifier = Modifier.padding(start = 16.dp, end = 16.dp, top = 12.dp),
+        )
+
         // Varanasi Shorts from the last week
         Spacer(Modifier.height(4.dp))
         ShortsRow(vm)

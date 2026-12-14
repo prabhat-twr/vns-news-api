@@ -15,6 +15,9 @@ android {
         // Play Store needs a higher versionCode for every upload; CI passes the run number.
         versionCode = (System.getenv("VERSION_CODE") ?: "1").toInt()
         versionName = "1.0.0"
+        // Gemini key for the Kashi Sahayak chat: from the GEMINI_API_KEY GitHub secret in CI, or
+        // a local env var. Empty means the chat shows "not available" instead of calling Gemini.
+        buildConfigField("String", "GEMINI_API_KEY", "\"${System.getenv("GEMINI_API_KEY") ?: ""}\"")
     }
 
     // Release signing: the upload keystore is never stored in the repo. CI decodes it from
@@ -53,6 +56,7 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
     }
 }
 

@@ -61,3 +61,25 @@ class NewsReelsTest {
         assertEquals(listOf("c", "a"), list.map { it.id })
     }
 }
+
+class AssistantTest {
+    @Test
+    fun groundingWorksWithEmptyFeedAndNamesVaranasiNews() {
+        assertTrue(groundingPrompt(Feed()).contains("not loaded"))
+        val n = NewsItem("1", "गंगा घाट पर सफाई अभियान", "", "varanasi", "varanasi", "", null, null, "", false, 5)
+        assertTrue(groundingPrompt(Feed(news = listOf(n))).contains("गंगा घाट पर सफाई अभियान"))
+    }
+}
+
+class VoiceTest {
+    @Test
+    fun speechTextHasNoMarkdownLinksOrEmoji() {
+        val out = cleanForSpeech("**गंगा आरती** शाम 6 बजे 🙏✨ देखें https://x.com/a #kashi")
+        assertEquals("गंगा आरती शाम 6 बजे देखें kashi", out)
+    }
+
+    @Test
+    fun voiceStyleAsksForSpokenAnswers() {
+        assertTrue(VOICE_STYLE.contains("SPOKEN"))
+    }
+}
