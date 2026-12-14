@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:13:34+05:30",
+  "generated_at": "2026-12-14T13:45:42+05:30",
   "location": {
     "name": "Varanasi, Uttar Pradesh, India",
     "lat": 25.3176,
@@ -7,94 +7,6 @@
   },
   "calculation_method": "Drik Ganita (JPL DE421 ephemeris, Lahiri ayanamsa)",
   "days": [
-    {
-      "date": "2026-12-13",
-      "vara": "Sunday (Ravivara)",
-      "vara_hi": "रविवार",
-      "lunar_month": {
-        "purnimanta": "Margashirsha",
-        "purnimanta_hi": "मार्गशीर्ष",
-        "amanta": "Margashirsha",
-        "adhik": false
-      },
-      "tithi": [
-        {
-          "name": "Chaturthi",
-          "name_hi": "चतुर्थी",
-          "paksha": "Shukla",
-          "ends_at": "2026-12-13T16:48:00+05:30"
-        },
-        {
-          "name": "Panchami",
-          "name_hi": "पंचमी",
-          "paksha": "Shukla",
-          "ends_at": null
-        }
-      ],
-      "nakshatra": [
-        {
-          "name": "Shravana",
-          "name_hi": "श्रवण",
-          "ends_at": null
-        }
-      ],
-      "yoga": [
-        {
-          "name": "Dhruva",
-          "name_hi": "ध्रुव",
-          "ends_at": "2026-12-13T12:14:00+05:30"
-        },
-        {
-          "name": "Vyaghata",
-          "name_hi": "व्याघात",
-          "ends_at": null
-        }
-      ],
-      "karana": [
-        {
-          "name": "Vishti",
-          "name_hi": "विष्टि",
-          "ends_at": "2026-12-13T16:48:00+05:30"
-        },
-        {
-          "name": "Bava",
-          "name_hi": "बव",
-          "ends_at": "2026-12-14T06:04:00+05:30"
-        },
-        {
-          "name": "Balava",
-          "name_hi": "बालव",
-          "ends_at": null
-        }
-      ],
-      "sunrise": "2026-12-13T06:34:00+05:30",
-      "sunset": "2026-12-13T17:09:00+05:30",
-      "moonrise": "2026-12-13T09:45:00+05:30",
-      "moonset": "2026-12-13T20:49:00+05:30",
-      "rahu_kaal": {
-        "start": "2026-12-13T15:50:00+05:30",
-        "end": "2026-12-13T17:09:00+05:30"
-      },
-      "yamaganda_kaal": {
-        "start": "2026-12-13T11:52:00+05:30",
-        "end": "2026-12-13T13:11:00+05:30"
-      },
-      "gulika_kaal": {
-        "start": "2026-12-13T14:30:00+05:30",
-        "end": "2026-12-13T15:50:00+05:30"
-      },
-      "abhijit_muhurat": {
-        "start": "2026-12-13T11:30:00+05:30",
-        "end": "2026-12-13T12:13:00+05:30"
-      },
-      "festivals_and_vrats": [
-        {
-          "name": "Vinayaka Chaturthi",
-          "name_hi": "विनायक चतुर्थी",
-          "type": "vrat"
-        }
-      ]
-    },
     {
       "date": "2026-12-14",
       "vara": "Monday (Somavara)",
@@ -712,6 +624,104 @@
         {
           "name": "Mokshada Ekadashi",
           "name_hi": "मोक्षदा एकादशी",
+          "type": "vrat"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "vara": "Monday (Somavara)",
+      "vara_hi": "सोमवार",
+      "lunar_month": {
+        "purnimanta": "Margashirsha",
+        "purnimanta_hi": "मार्गशीर्ष",
+        "amanta": "Margashirsha",
+        "adhik": false
+      },
+      "tithi": [
+        {
+          "name": "Dwadashi",
+          "name_hi": "द्वादशी",
+          "paksha": "Shukla",
+          "ends_at": "2026-12-21T17:36:00+05:30"
+        },
+        {
+          "name": "Trayodashi",
+          "name_hi": "त्रयोदशी",
+          "paksha": "Shukla",
+          "ends_at": null
+        }
+      ],
+      "nakshatra": [
+        {
+          "name": "Bharani",
+          "name_hi": "भरणी",
+          "ends_at": "2026-12-21T13:08:00+05:30"
+        },
+        {
+          "name": "Krittika",
+          "name_hi": "कृत्तिका",
+          "ends_at": null
+        }
+      ],
+      "yoga": [
+        {
+          "name": "Siddha",
+          "name_hi": "सिद्ध",
+          "ends_at": "2026-12-22T01:31:00+05:30"
+        },
+        {
+          "name": "Sadhya",
+          "name_hi": "साध्य",
+          "ends_at": null
+        }
+      ],
+      "karana": [
+        {
+          "name": "Bava",
+          "name_hi": "बव",
+          "ends_at": "2026-12-21T07:00:00+05:30"
+        },
+        {
+          "name": "Balava",
+          "name_hi": "बालव",
+          "ends_at": "2026-12-21T17:36:00+05:30"
+        },
+        {
+          "name": "Kaulava",
+          "name_hi": "कौलव",
+          "ends_at": "2026-12-22T04:04:00+05:30"
+        },
+        {
+          "name": "Taitila",
+          "name_hi": "तैतिल",
+          "ends_at": null
+        }
+      ],
+      "sunrise": "2026-12-21T06:39:00+05:30",
+      "sunset": "2026-12-21T17:12:00+05:30",
+      "moonrise": "2026-12-21T14:23:00+05:30",
+      "moonset": "2026-12-22T04:34:00+05:30",
+      "rahu_kaal": {
+        "start": "2026-12-21T07:58:00+05:30",
+        "end": "2026-12-21T09:17:00+05:30"
+      },
+      "yamaganda_kaal": {
+        "start": "2026-12-21T10:36:00+05:30",
+        "end": "2026-12-21T11:56:00+05:30"
+      },
+      "gulika_kaal": {
+        "start": "2026-12-21T13:15:00+05:30",
+        "end": "2026-12-21T14:34:00+05:30"
+      },
+      "abhijit_muhurat": {
+        "start": "2026-12-21T11:34:00+05:30",
+        "end": "2026-12-21T12:17:00+05:30"
+      },
+      "festivals_and_vrats": [
+        {
+          "name": "Som Pradosh Vrat",
+          "name_hi": "सोम प्रदोष व्रत",
           "type": "vrat"
         }
       ]
