@@ -1,29 +1,16 @@
 {
-  "generated_at": "2026-12-14T13:45:42+05:30",
+  "generated_at": "2026-12-15T19:54:14+05:30",
   "location": {
     "name": "Varanasi, Uttar Pradesh, India",
     "lat": 25.3176,
     "lng": 82.9739
   },
   "window": {
-    "start": "2026-12-14",
-    "end": "2027-01-27"
+    "start": "2026-12-15",
+    "end": "2027-01-28"
   },
   "calculation_method": "Drik Ganita (JPL DE421 ephemeris, Lahiri ayanamsa)",
   "observances": [
-    {
-      "id": "vivah-panchami-2026-12-14",
-      "name": "Vivah Panchami",
-      "name_hi": "विवाह पंचमी",
-      "type": "tyohar",
-      "date": "2026-12-14",
-      "tithi": "Panchami",
-      "paksha": "Shukla",
-      "month": "Margashirsha",
-      "description": "Wedding of Rama and Sita.",
-      "date_confidence": "calculated",
-      "source_url": null
-    },
     {
       "id": "mokshada-ekadashi-2026-12-20",
       "name": "Mokshada Ekadashi",
