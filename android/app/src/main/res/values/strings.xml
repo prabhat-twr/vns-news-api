@@ -1,4 +1,5 @@
 <resources>
     <string name="app_name">Banaras Buzz</string>
+    <string name="widget_large_description">पूरा पंचांग: तिथि (कब तक), नक्षत्र, योग, करण, सूर्योदय-सूर्यास्त, चंद्रोदय, राहुकाल और शुभ मुहूर्त</string>
     <string name="widget_description">आज का राहुकाल, शुभ मुहूर्त और तिथि, उलटी गिनती के साथ</string>
 </resources>

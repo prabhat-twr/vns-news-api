@@ -130,6 +130,11 @@ fun AlertSettingsDialog(onDismiss: () -> Unit, say: (String) -> Unit) {
                         say("होम स्क्रीन पर खाली जगह को दबाकर रखें → विजेट → Banaras Buzz → आज का पंचांग")
                     }
                 }
+                Hint("📅 बड़ा विजेट जोड़ें — तिथि कब तक, नक्षत्र, सूर्योदय, सब एक साथ") {
+                    if (!PanchangWidgetLarge.requestPin(context)) {
+                        say("होम स्क्रीन पर खाली जगह को दबाकर रखें → विजेट → Banaras Buzz → पूरा पंचांग (बड़ा)")
+                    }
+                }
                 Text("शुरू होने पर अलग से सूचना (आवाज़ के साथ)", fontSize = 12.5.sp, color = BB.Muted, fontWeight = FontWeight.SemiBold)
                 AlertRow(
                     "🌑", "राहुकाल अलर्ट",

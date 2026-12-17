@@ -164,8 +164,21 @@ fun PanchangScreen(vm: FeedViewModel, actions: AppActions) {
             )
         }
 
-        val tithi = p.tithi.firstOrNull()
-        val nak = p.nakshatra.firstOrNull()
+        // On today's page the tithi, nakshatra, yoga and karana follow the clock: when one ends
+        // (say Ekadashi at 8:30 PM) the next one shows straight away, even on the same date.
+        val live = isToday && p.date == today.toString()
+        var now by remember { mutableStateOf(System.currentTimeMillis()) }
+        if (live) LaunchedEffect(p) {
+            while (true) {
+                val next = (p.tithi + p.nakshatra + p.yoga + p.karana).map { it.endsAt }
+                    .filter { it > System.currentTimeMillis() }.minOrNull() ?: break
+                kotlinx.coroutines.delay((next - System.currentTimeMillis()).coerceAtLeast(0) + 1_000)
+                now = System.currentTimeMillis()
+            }
+        }
+        fun pick(list: List<Anga>) = if (live) list.runningAt(now) else list.firstOrNull()
+        val tithi = pick(p.tithi)
+        val nak = pick(p.nakshatra)
         Column(
             Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp),
@@ -265,8 +278,8 @@ fun PanchangScreen(vm: FeedViewModel, actions: AppActions) {
             }
 
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                SmallFact("योग", p.yoga.firstOrNull()?.let { it.nameHi ?: it.name } ?: "—", Modifier.weight(1f))
-                SmallFact("करण", p.karana.firstOrNull()?.let { it.nameHi ?: it.name } ?: "—", Modifier.weight(1f))
+                SmallFact("योग", pick(p.yoga)?.let { it.nameHi ?: it.name } ?: "—", Modifier.weight(1f))
+                SmallFact("करण", pick(p.karana)?.let { it.nameHi ?: it.name } ?: "—", Modifier.weight(1f))
                 SmallFact("चंद्रोदय", clock(p.moonrise).ifBlank { "—" }, Modifier.weight(1f))
             }
         }
@@ -371,7 +384,13 @@ private fun BigValue(text: String) {
 
 @Composable
 private fun EndsAt(millis: Long) {
-    if (millis != 0L) Text("${clockShort(millis)} तक", fontSize = 12.sp, color = BB.Muted)
+    // Shown prominently: people plan around "अष्टमी 11:26 PM तक".
+    if (millis != 0L) Text(
+        "⏳ ${clockShort(millis)} तक",
+        fontSize = 14.sp,
+        fontWeight = FontWeight.Bold,
+        color = BB.SaffronDeep,
+    )
 }
 
 @Composable

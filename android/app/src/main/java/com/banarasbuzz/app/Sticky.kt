@@ -50,25 +50,41 @@ object StickyPanchang {
         val sunrise: Long,
         val sunset: Long,
         val festivals: List<String>,
+        /** When the shown tithi / nakshatra end, so the notification and widgets switch on time. */
+        val changes: List<Long> = emptyList(),
     )
 
-    /** Tithi, nakshatra and today's vrat from the cached feed files, if they are for today. */
-    private fun today(context: Context, date: LocalDate): Today {
+    private fun endMillis(o: JSONObject): Long = try {
+        o.optString("ends_at").takeIf { it.isNotBlank() && it != "null" }
+            ?.let { ZonedDateTime.parse(it).toInstant().toEpochMilli() } ?: 0L
+    } catch (e: Exception) {
+        0L
+    }
+
+    /**
+     * Tithi, nakshatra and today's vrat from the cached feed files, if they are for today. The
+     * tithi and nakshatra are the ones running at [now], not the ones at sunrise.
+     */
+    private fun today(context: Context, date: LocalDate, now: Long): Today {
         var tithi: String? = null
         var nakshatra: String? = null
         var sunrise = SolarDay.event(date, rising = true)
         var sunset = SolarDay.event(date, rising = false)
         val festivals = mutableListOf<String>()
+        val changes = mutableListOf<Long>()
         try {
             val o = cachedPanchangJson(context)
             if (o != null) {
                 if (o.optString("date") == date.toString()) {
-                    o.optJSONArray("tithi")?.optJSONObject(0)?.let { t ->
+                    PanchangWidgetLarge.current(o.optJSONArray("tithi"), now)?.let { t ->
+                        changes += endMillis(t)
                         val name = t.optString("name_hi").ifBlank { tithiInHindi(t.optString("name")) }
                         tithi = listOf(pakshaInHindi(t.optString("paksha")).removeSuffix(" पक्ष"), name)
-                            .filter { it.isNotBlank() }.joinToString(" ")
+                            .filter { it.isNotBlank() }.joinToString(" ") +
+                            (endMillis(t).takeIf { it > 0 }?.let { " ${clockShort(it)} तक" } ?: "")
                     }
-                    o.optJSONArray("nakshatra")?.optJSONObject(0)?.let { n ->
+                    PanchangWidgetLarge.current(o.optJSONArray("nakshatra"), now)?.let { n ->
+                        changes += endMillis(n)
                         nakshatra = n.optString("name_hi").ifBlank { nakshatraInHindi(n.optString("name")) }
                     }
                     o.optString("sunrise").takeIf { it.isNotBlank() }
@@ -90,7 +106,7 @@ object StickyPanchang {
         } catch (e: Exception) {
             // Fall back to the calculated sunrise/sunset only.
         }
-        return Today(tithi, nakshatra, sunrise, sunset, festivals.distinct())
+        return Today(tithi, nakshatra, sunrise, sunset, festivals.distinct(), changes.filter { it > now })
     }
 
     const val ACTION_RESTORE = "com.banarasbuzz.app.STICKY_RESTORE"
@@ -115,7 +131,7 @@ object StickyPanchang {
         val date = todayIst()
         val w = PanchangAlerts.windows(context, date)
         val shubhToday = date.dayOfWeek != DayOfWeek.WEDNESDAY
-        val info = today(context, date)
+        val info = today(context, date, now)
         val midnight = date.plusDays(1).atStartOfDay(IST).toInstant().toEpochMilli()
 
         val inRahu = now in w.rahu.start until w.rahu.end
@@ -156,7 +172,7 @@ object StickyPanchang {
             if (info.festivals.isNotEmpty()) add("आज: ${info.festivals.joinToString(", ")}")
         }.joinToString("\n")
 
-        val next = listOf(w.rahu.start, w.rahu.end, w.abhijit.start, w.abhijit.end, midnight)
+        val next = (listOf(w.rahu.start, w.rahu.end, w.abhijit.start, w.abhijit.end, midnight) + info.changes)
             .filter { it > now }.minOrNull() ?: midnight
         return Status(date, title, line2, details, countdownTo, label, inRahu, inShubh, rahuRange,
             if (shubhToday) shubhRange else null, next)
@@ -185,10 +201,13 @@ object StickyPanchang {
         alarms.cancel(alarm(context))
         val st = status(context)
         val widgets = PanchangWidget.update(context, st)
+        // The large widget also changes when tithi/nakshatra/yoga/karana end.
+        val largeNext = PanchangWidgetLarge.update(context, st)
         val pinned = postNotification(context, st)
-        if (pinned || widgets) {
+        if (pinned || widgets || largeNext != null) {
             // Refresh again at the next start/end, or at midnight for the new day.
-            PanchangAlerts.setAlarm(alarms, context, st.nextRefresh + 1_000, alarm(context))
+            val next = minOf(st.nextRefresh, largeNext ?: Long.MAX_VALUE)
+            PanchangAlerts.setAlarm(alarms, context, next + 1_000, alarm(context))
         }
     }
 

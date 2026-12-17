@@ -59,6 +59,9 @@ data class Anga(val name: String, val paksha: String?, val endsAt: Long, val nam
 
 data class TimeWindow(val start: Long, val end: Long)
 
+/** The anga running at [now] — tithis change by the clock, not at midnight. */
+fun List<Anga>.runningAt(now: Long): Anga? = firstOrNull { it.endsAt == 0L || it.endsAt > now } ?: lastOrNull()
+
 /** One day's Varanasi panchang (varanasi-panchang-daily.json). */
 data class Panchang(
     val date: String,
