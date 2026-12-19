@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T03:55:22+05:30",
+  "generated_at": "2026-12-20T03:09:55+05:30",
   "location": {
     "name": "Varanasi, Uttar Pradesh, India",
     "lat": 25.3176,
     "lng": 82.9739
   },
   "window": {
-    "start": "2026-12-19",
-    "end": "2027-02-01"
+    "start": "2026-12-20",
+    "end": "2027-02-02"
   },
   "calculation_method": "Drik Ganita (JPL DE421 ephemeris, Lahiri ayanamsa)",
   "observances": [
@@ -190,6 +190,19 @@
       "paksha": "Krishna",
       "month": "Magha",
       "description": "Ganesha fast broken at moonrise.",
+      "date_confidence": "calculated",
+      "source_url": null
+    },
+    {
+      "id": "shattila-ekadashi-2027-02-02",
+      "name": "Shattila Ekadashi",
+      "name_hi": "षटतिला एकादशी",
+      "type": "vrat",
+      "date": "2027-02-02",
+      "tithi": "Ekadashi",
+      "paksha": "Krishna",
+      "month": "Magha",
+      "description": "Ekadashi fast dedicated to Lord Vishnu.",
       "date_confidence": "calculated",
       "source_url": null
     }
