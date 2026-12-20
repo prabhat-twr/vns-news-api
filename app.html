@@ -773,7 +773,7 @@ function checkScreen() {
 // ---------- render + events ----------
 // Which sections are live. News and Panchang are; the rest show "coming soon" until their data
 // is ready. Set a flag to true to bring that section back.
-const FEATURES = { events: false, business: false, community: false, explore: false };
+const FEATURES = { events: true, business: false, community: false, explore: false };
 const SOON_BADGE = `<span class="soon">जल्द आ रहा है</span>`;
 const SOON = {
   events: ["आज बनारस में", "📅", "शहर के कार्यक्रम, एक जगह", ["घाटों और मंदिरों के आयोजन", "संगीत, नाटक और प्रदर्शनियाँ", "देव दीपावली, नाग नथैया जैसे बड़े पर्व"]],

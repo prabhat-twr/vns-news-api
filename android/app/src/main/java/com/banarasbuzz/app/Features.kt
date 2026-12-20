@@ -33,7 +33,7 @@ import androidx.compose.ui.unit.sp
  * their data is ready. Flip a flag to true to bring that section back as it was.
  */
 object Features {
-    const val EVENTS = false
+    const val EVENTS = true
     const val BUSINESS = false
     const val COMMUNITY = false
     const val EXPLORE = false
