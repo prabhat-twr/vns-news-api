@@ -1,162 +1,979 @@
 {
-  "generated_at": "2026-12-20T05:55:00+05:30",
-  "location": "Varanasi, India",
-  "window": {
-    "end": "2026-12-20",
-    "start": "2026-12-20"
-  },
   "events": [
     {
-      "id": "gita-jayanti-mokshada-ekadashi-2026-12-20",
-      "name": "Gita Jayanti / Mokshada Ekadashi",
-      "category": "religious",
-      "start": "2026-12-20T00:00:00+05:30",
-      "end": "2026-12-20T20:14:00+05:30",
-      "all_day": true,
-      "date_confidence": "confirmed",
-      "date_note": "Ekadashi until 8:14 pm in Varanasi; parana on 21 December, 6:39-8:46 am.",
-      "location": {
-        "name": "Temples across Varanasi (BHU New Vishwanath Temple, Tulsi Manas, Kashi Vishwanath Dham)",
-        "lat": null,
-        "lng": null,
-        "coordinate_precision": null
-      },
-      "description": "Gita Jayanti and Mokshada Ekadashi fall on the same day this year, so temples across the city will see special programmes and crowds through the day.",
-      "source_url": "https://hellobanaras.com/varanasi-this-week-december-14-2026",
-      "image_url": null
-    },
-    {
-      "id": "the-banaras-fest-day2-2026-12-20",
-      "name": "The Banaras Fest (Day 2)",
-      "category": "cultural",
-      "start": "2026-12-20T12:00:00+05:30",
-      "end": "2026-12-20T21:30:00+05:30",
       "all_day": false,
-      "date_confidence": "confirmed",
-      "date_note": "Ticket listings conflict: one report says entry is free, ticket platforms list passes from about Rs 854-899. Confirm at the venue/checkout before going.",
-      "location": {
-        "name": "Institute of Fine Arts, Ghamahapur, Darekhu-Gangapur Road, Gangapur, Varanasi 221302",
-        "lat": 25.2926,
-        "lng": 82.8842,
-        "coordinate_precision": "approximate"
-      },
-      "description": "Second and final day of the two-day art, literature, music, fashion and food festival at Rohania/Gangapur, with live performances, a flea market and food stalls.",
-      "source_url": "https://www.kashitaxi.in/en/the-banaras-fest-varanasi-2026",
-      "image_url": null
-    },
-    {
-      "id": "varanasipex-2026-2026-12-20",
-      "name": "VARANASIPEX-2026 Stamp Exhibition",
       "category": "cultural",
-      "start": "2026-12-20T00:00:00+05:30",
-      "end": null,
-      "all_day": true,
       "date_confidence": "confirmed",
-      "date_note": "Second day; entry is free, opening hours were not announced.",
+      "date_note": "Conference runs 19-21 December and concludes by 3 pm on 21 December. Participation is by invitation and registration only.",
+      "description": "Labour economists from across India wrap up their three-day BHU conference on jobs, informal work, women's employment, AI and social security.",
+      "end": "2026-12-21T15:00:00+05:30",
+      "id": "isle-annual-conference-closing-day-2026-12-21",
+      "image_url": null,
       "location": {
-        "name": "Varanasi Head Post Office, Visheshwarganj",
+        "coordinate_precision": null,
         "lat": null,
         "lng": null,
-        "coordinate_precision": null
+        "name": "Department of Economics, BHU"
       },
-      "description": "A two-day district-level philately exhibition by the Department of Posts, with stamps on display and a special cover and postcard; free entry for everyone.",
-      "source_url": "https://hellobanaras.com/stories/free-stamp-exhibition-varanasipex-2026-at-varanasi-head-post-office-on-19-20",
-      "image_url": null
+      "name": "67th ISLE Annual Conference (Closing Day)",
+      "source_url": "https://hellobanaras.com/stories/labour-economists-67th-national-conference-at-bhu-from-19-to-21-december",
+      "start": "2026-12-21T00:00:00+05:30"
     },
     {
-      "id": "climate-change-journalism-conference-2026-12-20",
-      "name": "International Conference: Climate Change & Journalism (Day 2)",
-      "category": "cultural",
-      "start": "2026-12-20T00:00:00+05:30",
-      "end": null,
       "all_day": true,
-      "date_confidence": "confirmed",
-      "date_note": "Day 2 has technical sessions, a book discussion and a valedictory session with the play Chandralika.",
-      "location": {
-        "name": "Gandhi Adhyayan Peeth Auditorium, Mahatma Gandhi Kashi Vidyapith",
-        "lat": null,
-        "lng": null,
-        "coordinate_precision": null
-      },
-      "description": "Closing day of the two-day international conference on climate change and the media's responsibility, organised at Mahatma Gandhi Kashi Vidyapith.",
-      "source_url": "https://timesasian.com/?p=7673",
-      "image_url": null
-    },
-    {
-      "id": "bhu-student-biennale-last-day-2026-12-20",
-      "name": "BHU Student Biennale (Last Day)",
       "category": "cultural",
-      "start": "2026-12-20T00:00:00+05:30",
-      "end": null,
-      "all_day": true,
       "date_confidence": "confirmed",
-      "date_note": "Last listed day of the student biennale.",
-      "location": {
-        "name": "Swatantrata Bhawan, BHU",
-        "lat": null,
-        "lng": null,
-        "coordinate_precision": null
-      },
-      "description": "Final day to see the BHU Student Biennale exhibition at Swatantrata Bhawan before it closes.",
-      "source_url": "https://hellobanaras.com/varanasi-this-week-december-14-2026",
-      "image_url": null
-    },
-    {
-      "id": "cii-banaras-biennale-exhibitions-2026-12-20",
-      "name": "CII Banaras Biennale Exhibitions",
-      "category": "cultural",
-      "start": "2026-12-20T00:00:00+05:30",
+      "date_note": "Exhibitions continue until 31 December across 17 venues; check each venue's timing and entry before going. Chet Singh Fort is by invite only.",
+      "description": "Art exhibitions of the first CII Banaras Biennale remain on view across the city, including Lines in the Water and Ek Dhaga, Ek Duniya at Bharat Kala Bhavan.",
       "end": "2026-12-31T23:59:00+05:30",
+      "id": "cii-banaras-biennale-exhibitions-2026-12-21",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Multiple venues: Bharat Kala Bhavan (BHU), Jnana Pravaha, Namo Ghat and others"
+      },
+      "name": "CII Banaras Biennale Exhibitions",
+      "source_url": "https://hellobanaras.com/events/cii-banaras-biennale-2026",
+      "start": "2026-12-21T00:00:00+05:30"
+    },
+    {
       "all_day": true,
+      "category": "cultural",
       "date_confidence": "confirmed",
-      "date_note": "Exhibitions continue until 31 December; check each venue's timing before going.",
+      "date_note": "Day 2 of the 19, 21 and 22 December programme; theme: Meditation, Goodness and the Ending of Fragmentation. Registration is required for confirmed session timings; some dialogues are also online on Zoom.",
+      "description": "Educators, students and researchers gather in Sarnath for workshops and dialogues on meditation, consciousness and education, linked to World Meditation Day.",
+      "end": null,
+      "id": "education-wholeness-world-meditation-day-2026-12-21",
+      "image_url": null,
       "location": {
-        "name": "Multiple venues: Bharat Kala Bhavan (BHU), Chet Singh Fort, Namo Ghat, Jnana Pravaha",
+        "coordinate_precision": null,
         "lat": null,
         "lng": null,
-        "coordinate_precision": null
+        "name": "Sunbeam School, Sarnath"
       },
-      "description": "Art exhibitions of the first CII Banaras Biennale are on view across the city until 31 December.",
+      "name": "Education and Wholeness / World Meditation Day",
+      "source_url": "https://www.emerge.ooo/world-meditation-day-2026",
+      "start": "2026-12-21T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "religious",
+      "date_confidence": "confirmed",
+      "date_note": "28-day residential programme organised by ICCR, the Ministry of External Affairs and BHU's Centre for India Studies; not a public walk-in event.",
+      "description": "Twenty-three participants from seven countries begin a 28-day residential programme at BHU on Indian priesthood traditions, Vedic rituals and sanskar.",
+      "end": null,
+      "id": "bhu-international-priesthood-training-begins-2026-12-21",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Banaras Hindu University (BHU)"
+      },
+      "name": "International Priesthood Training Begins at BHU",
+      "source_url": "https://www.uniindia.com/north-india/religion-up-priesthood-training-at-bhu/283282",
+      "start": "2026-12-21T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "sports",
+      "date_confidence": "confirmed",
+      "date_note": "Competition runs 21-23 December; exact session timings were not announced in the sources checked. Gold medallists qualify for the Zagreb ranking series event.",
+      "description": "India's senior national wrestling championships begin at BHU, with freestyle, Greco-Roman and women's categories over three days.",
+      "end": null,
+      "id": "senior-national-wrestling-championships-day1-2026-12-21",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Dr Vibhuti Narayan Singh Indoor Stadium, BHU"
+      },
+      "name": "Senior National Wrestling Championships (Day 1)",
+      "source_url": "https://www.indiasportshub.com/articles/wfi-makes-2026-senior-nationals-the-sole-gateway-for-india-s-zagreb-ranking-series-selection",
+      "start": "2026-12-21T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "religious",
+      "date_confidence": "confirmed",
+      "date_note": "Trayodashi begins at 5:36 pm. Mokshada Ekadashi parana is also on 21 December, 6:39-8:46 am.",
+      "description": "Monday's Pradosh vrat falls on 21 December, so Shiva temples across the city are expected to see devotees through the evening.",
+      "end": null,
+      "id": "soma-pradosh-vrat-2026-12-21",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Shiva temples across Varanasi"
+      },
+      "name": "Soma Pradosh Vrat",
       "source_url": "https://hellobanaras.com/varanasi-in-december-2026",
-      "image_url": null
+      "start": "2026-12-21T00:00:00+05:30"
     },
     {
-      "id": "avengers-doomsday-shows-2026-12-20",
-      "name": "Avengers: Doomsday - Movie Shows",
-      "category": "tourism",
-      "start": "2026-12-20T08:00:00+05:30",
-      "end": "2026-12-20T23:15:00+05:30",
-      "all_day": false,
+      "all_day": true,
+      "category": "jobs",
       "date_confidence": "confirmed",
-      "date_note": "42 shows at 5 cinemas today, tickets roughly Rs 200-800; first show 8:00 am at IP Sigra.",
+      "date_note": "Venue and start time were not given in the schedule report; check with the UPSRTC Varanasi regional manager's office before going. Toll-free: 1800-180-2877. Eligibility: Class 8 pass, age 23.5-58, HMV licence at least two years old.",
+      "description": "UPSRTC is hiring contract bus drivers for the Varanasi region through a one-day job fair, with driving tests at regional level.",
+      "end": null,
+      "id": "upsrtc-driver-job-fair-2026-12-21",
+      "image_url": null,
       "location": {
-        "name": "IP Sigra, IP Vijaya, PDR Cinemas, JHV Cinemas and others",
+        "coordinate_precision": null,
         "lat": null,
         "lng": null,
-        "coordinate_precision": null
+        "name": "Varanasi region (confirm venue with UPSRTC regional office)"
       },
-      "description": "Avengers: Doomsday is showing all day across Varanasi multiplexes, from an 8 am first show to a late-night last show.",
-      "source_url": "https://seats.movie/varanasi/movies/avengers-doomsday-et00439706?tab=shows",
-      "image_url": null
+      "name": "UP Roadways Driver Job Fair",
+      "source_url": "https://hellobanaras.com/stories/up-roadways-driver-job-fair-for-varanasi-region-on-21-december-class-8-pass-can",
+      "start": "2026-12-21T00:00:00+05:30"
     },
     {
-      "id": "dune-part-three-shows-2026-12-20",
-      "name": "Dune: Part Three - Movie Shows",
-      "category": "tourism",
-      "start": "2026-12-20T19:15:00+05:30",
-      "end": "2026-12-20T21:45:00+05:30",
-      "all_day": false,
+      "all_day": true,
+      "category": "cultural",
       "date_confidence": "confirmed",
-      "date_note": "Evening show listed at IP Sigra, tickets from about Rs 250.",
+      "date_note": "Exhibitions continue until 31 December across multiple venues; check each venue's timing and entry before going.",
+      "description": "Art exhibitions of the first CII Banaras Biennale remain on view across the city, including at Bharat Kala Bhavan on the BHU campus.",
+      "end": null,
+      "id": "cii-banaras-biennale-exhibitions-2026-12-22",
+      "image_url": null,
       "location": {
-        "name": "IP Cinemas, IP Sigra Mall, Shastri Nagar",
+        "coordinate_precision": null,
         "lat": null,
         "lng": null,
-        "coordinate_precision": null
+        "name": "Multiple venues: Bharat Kala Bhavan (BHU), Jnana Pravaha, Namo Ghat and others"
       },
-      "description": "Dune: Part Three, released on 18 December, has shows today at IP Sigra in English and Hindi.",
-      "source_url": "https://www.district.in/movies/dune-part-three-movie-tickets-in-mughalsarai-MV207332",
-      "image_url": null
+      "name": "CII Banaras Biennale Exhibitions",
+      "source_url": "https://hellobanaras.com/events/cii-banaras-biennale-2026",
+      "start": "2026-12-22T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Programme days are 19, 21 and 22 December; registration is required for confirmed session timings.",
+      "description": "The closing day of the Sarnath programme of workshops and dialogues on meditation, consciousness and education.",
+      "end": null,
+      "id": "education-wholeness-final-day-2026-12-22",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Sunbeam School, Sarnath"
+      },
+      "name": "Education and Wholeness (Final Day)",
+      "source_url": "https://www.emerge.ooo/world-meditation-day-2026",
+      "start": "2026-12-22T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "likely",
+      "date_note": "Listed 22-31 December on the Development Commissioner (Handicrafts) portal as reported; the exact Varanasi ground was not yet published in sources checked, so confirm venue before going.",
+      "description": "A national handicrafts bazaar with about 120 artisan stalls selling handlooms, Banarasi weaves, carpets, brassware and wooden toys.",
+      "end": null,
+      "id": "gandhi-shilp-bazaar-2026-12-22",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Varanasi (exact ground to be announced; historically Bada Lalpur or Chaukaghat)"
+      },
+      "name": "Gandhi Shilp Bazaar (Opening Day)",
+      "source_url": "https://www.kashitaxi.in/en/gandhi-shilp-bazaar-varanasi-2026",
+      "start": "2026-12-22T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Part of a registered workshop running 9-26 December; confirm attendance arrangements with the organiser before travelling.",
+      "description": "A session of BHU's Constructive Personality through Preksha Meditation workshop, on friendliness, compassion, joy and balance.",
+      "end": null,
+      "id": "preksha-meditation-workshop-2026-12-22",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Bharat Adhyayan Kendra, BHU, Lanka"
+      },
+      "name": "Preksha Meditation Workshop at BHU",
+      "source_url": "https://dalimss.news/articles/varanasi-lanka-bhu-meditation-workshop-dec9-2026",
+      "start": "2026-12-22T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "sports",
+      "date_confidence": "confirmed",
+      "date_note": "Competition runs 21-23 December; exact session timings were not announced in the sources checked.",
+      "description": "Day two of India's senior national wrestling championships at BHU, across freestyle, Greco-Roman and women's categories.",
+      "end": null,
+      "id": "senior-national-wrestling-championships-day2-2026-12-22",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Dr Vibhuti Narayan Singh Indoor Stadium, BHU"
+      },
+      "name": "Senior National Wrestling Championships (Day 2)",
+      "source_url": "https://www.indiasportshub.com/articles/wfi-makes-2026-senior-nationals-the-sole-gateway-for-india-s-zagreb-ranking-series-selection",
+      "start": "2026-12-22T00:00:00+05:30"
+    },
+    {
+      "all_day": false,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Ticketed: Rs 349-749 on BookMyShow/District.",
+      "description": "Three generations of the Banaras Gharana perform sitar together in an intimate evening baithak in Bhelupur.",
+      "end": "2026-12-22T19:30:00+05:30",
+      "id": "baithak-musical-gathering-2026-12-22",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Academy of Indian Classical Music, Sitar Kunj, Bhadaini, Bhelupur"
+      },
+      "name": "Baithak - A Musical Gathering",
+      "source_url": "https://in.bookmyshow.com/events/baithak-a-musical-gathering/ete90kdd41",
+      "start": "2026-12-22T18:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Exhibitions continue until 31 December across multiple venues; check each venue's timing and entry before going.",
+      "description": "Art exhibitions of the first CII Banaras Biennale remain on view across the city, including at Bharat Kala Bhavan on the BHU campus.",
+      "end": null,
+      "id": "cii-banaras-biennale-exhibitions-2026-12-23",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Multiple venues: Bharat Kala Bhavan (BHU), Jnana Pravaha, Namo Ghat and others"
+      },
+      "name": "CII Banaras Biennale Exhibitions",
+      "source_url": "https://hellobanaras.com/events/cii-banaras-biennale-2026",
+      "start": "2026-12-23T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "religious",
+      "date_confidence": "confirmed",
+      "date_note": "Purnima tithi begins 10:47 am on 23 December and ends 6:57 am on 24 December (Varanasi timings).",
+      "description": "Dattatreya Jayanti is observed in Varanasi, with the Purnima fast beginning as the full-moon tithi starts late morning.",
+      "end": null,
+      "id": "dattatreya-jayanti-2026-12-23",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Temples across Varanasi"
+      },
+      "name": "Dattatreya Jayanti and Purnima Fast",
+      "source_url": "https://hellobanaras.com/varanasi-in-december-2026",
+      "start": "2026-12-23T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Runs 23 December to 3 January with multiple timed slots; tickets from Rs 399 on District. Premium pricing applies 25-27 December.",
+      "description": "A Christmas-season family carnival with a North Pole experience, snowfall and bubble shows, mascots, games and food stalls at Maldahiya.",
+      "end": null,
+      "id": "duchies-wonderworld-2026-12-23",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Duchie Duchie, Vinayak Plaza Compound, Maldahiya"
+      },
+      "name": "Duchie's Wonderworld (Opening Day)",
+      "source_url": "https://www.district.in/events/duchies-wonderworld-dec19-2026-buy-tickets",
+      "start": "2026-12-23T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "likely",
+      "date_note": "Listed 22-31 December on the Development Commissioner (Handicrafts) portal as reported; the exact Varanasi ground was not yet published in sources checked, so confirm venue before going.",
+      "description": "A national handicrafts bazaar with about 120 artisan stalls selling handlooms, Banarasi weaves, carpets, brassware and wooden toys.",
+      "end": null,
+      "id": "gandhi-shilp-bazaar-2026-12-23",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Varanasi (exact ground to be announced; historically Bada Lalpur or Chaukaghat)"
+      },
+      "name": "Gandhi Shilp Bazaar (Day 2)",
+      "source_url": "https://www.kashitaxi.in/en/gandhi-shilp-bazaar-varanasi-2026",
+      "start": "2026-12-23T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "civic",
+      "date_confidence": "confirmed",
+      "date_note": "Drive runs 23-31 December; district-level complaint venues were not yet announced in reports checked. Check status first on pmkisan.gov.in.",
+      "description": "On Kisan Diwas, Uttar Pradesh begins a special drive to clear pending PM-KISAN cases held up by e-KYC, Aadhaar and bank-record problems.",
+      "end": null,
+      "id": "kisan-diwas-pm-kisan-drive-2026-12-23",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Across Uttar Pradesh, including Varanasi district"
+      },
+      "name": "Kisan Diwas: PM-KISAN Pending-Case Drive Begins",
+      "source_url": "https://amaravatipatrika.in/article/up-pm-kisan-pending-cases-campaign-23-31-december-2026/",
+      "start": "2026-12-23T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Part of a registered workshop running 9-26 December; confirm attendance arrangements with the organiser before travelling.",
+      "description": "A session of BHU's Preksha Meditation workshop focusing on breathing and examination concerns.",
+      "end": null,
+      "id": "preksha-meditation-workshop-2026-12-23",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Bharat Adhyayan Kendra, BHU, Lanka"
+      },
+      "name": "Preksha Meditation Workshop at BHU",
+      "source_url": "https://dalimss.news/articles/varanasi-lanka-bhu-meditation-workshop-dec9-2026",
+      "start": "2026-12-23T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "sports",
+      "date_confidence": "confirmed",
+      "date_note": "Competition runs 21-23 December; exact session timings were not announced in the sources checked.",
+      "description": "The final day of the senior national wrestling championships at BHU, deciding national titles and Zagreb ranking-series qualification.",
+      "end": null,
+      "id": "senior-national-wrestling-championships-day3-2026-12-23",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Dr Vibhuti Narayan Singh Indoor Stadium, BHU"
+      },
+      "name": "Senior National Wrestling Championships (Final Day)",
+      "source_url": "https://www.indiasportshub.com/articles/wfi-makes-2026-senior-nationals-the-sole-gateway-for-india-s-zagreb-ranking-series-selection",
+      "start": "2026-12-23T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Exhibitions continue until 31 December across multiple venues; check each venue's timing and entry before going.",
+      "description": "Art exhibitions of the first CII Banaras Biennale remain on view across the city, including at Bharat Kala Bhavan on the BHU campus.",
+      "end": null,
+      "id": "cii-banaras-biennale-exhibitions-2026-12-24",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Multiple venues: Bharat Kala Bhavan (BHU), Jnana Pravaha, Namo Ghat and others"
+      },
+      "name": "CII Banaras Biennale Exhibitions",
+      "source_url": "https://hellobanaras.com/events/cii-banaras-biennale-2026",
+      "start": "2026-12-24T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Runs 23 December to 3 January with multiple timed slots; tickets from Rs 399 on District. Premium pricing applies 25-27 December.",
+      "description": "A Christmas-season family carnival with a North Pole experience, snowfall and bubble shows, mascots, games and food stalls at Maldahiya.",
+      "end": null,
+      "id": "duchies-wonderworld-2026-12-24",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Duchie Duchie, Vinayak Plaza Compound, Maldahiya"
+      },
+      "name": "Duchie's Wonderworld (Day 2)",
+      "source_url": "https://www.district.in/events/duchies-wonderworld-dec19-2026-buy-tickets",
+      "start": "2026-12-24T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "likely",
+      "date_note": "Listed 22-31 December on the Development Commissioner (Handicrafts) portal as reported; the exact Varanasi ground was not yet published in sources checked, so confirm venue before going.",
+      "description": "A national handicrafts bazaar with about 120 artisan stalls selling handlooms, Banarasi weaves, carpets, brassware and wooden toys.",
+      "end": null,
+      "id": "gandhi-shilp-bazaar-2026-12-24",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Varanasi (exact ground to be announced; historically Bada Lalpur or Chaukaghat)"
+      },
+      "name": "Gandhi Shilp Bazaar (Day 3)",
+      "source_url": "https://www.kashitaxi.in/en/gandhi-shilp-bazaar-varanasi-2026",
+      "start": "2026-12-24T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "religious",
+      "date_confidence": "confirmed",
+      "date_note": "Purnima holds at sunrise and ends 6:57 am on 24 December (Varanasi timings).",
+      "description": "Margashirsha Purnima and Annapurna Jayanti are observed in Kashi, drawing devotees to the Annapurna temple near Vishwanath Dham.",
+      "end": null,
+      "id": "margashirsha-purnima-annapurna-jayanti-2026-12-24",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Annapurna Temple and temples across Varanasi"
+      },
+      "name": "Margashirsha Purnima and Annapurna Jayanti",
+      "source_url": "https://hellobanaras.com/varanasi-in-december-2026",
+      "start": "2026-12-24T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Part of a registered workshop running 9-26 December; no session on 25 December. Confirm attendance arrangements before travelling.",
+      "description": "A session of BHU's Preksha Meditation workshop led by a BHU psychology professor, before the Christmas break.",
+      "end": null,
+      "id": "preksha-meditation-workshop-2026-12-24",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Bharat Adhyayan Kendra, BHU, Lanka"
+      },
+      "name": "Preksha Meditation Workshop at BHU",
+      "source_url": "https://dalimss.news/articles/varanasi-lanka-bhu-meditation-workshop-dec9-2026",
+      "start": "2026-12-24T00:00:00+05:30"
+    },
+    {
+      "all_day": false,
+      "category": "religious",
+      "date_confidence": "likely",
+      "date_note": "Exact 2026 service timings were not yet published in sources checked; in past years the cathedral service began around 10:30 pm. Confirm with the parish before going.",
+      "description": "Christmas Eve midnight services are held at St. Mary's Cathedral in Cantonment and historic churches at Godowlia and Sigra.",
+      "end": null,
+      "id": "christmas-eve-midnight-mass-2026-12-24",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "St. Mary's Cathedral, Cantonment; St. Thomas Church, Godowlia; St. Paul's Church, Sigra"
+      },
+      "name": "Christmas Eve Midnight Mass",
+      "source_url": "http://hellobanaras.com/christmas-in-varanasi",
+      "start": "2026-12-24T22:30:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Runs 25-27 December; reported hours 10 am-8 pm. Entry is reported free; confirm timings with BHU before going.",
+      "description": "BHU's annual flower exhibition on the Malaviya Bhavan lawns, held for Mahamana Madan Mohan Malaviya's birth anniversary, with winter blooms and competitions.",
+      "end": null,
+      "id": "bhu-flower-show-2026-12-25",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Malaviya Bhavan Lawns, BHU Campus, Lanka"
+      },
+      "name": "BHU Flower Show / Malaviya Smriti Pushp Pradarshani (Opening Day)",
+      "source_url": "https://www.kashitaxi.in/en/bhu-flower-show-malaviya-pradarshani-guide",
+      "start": "2026-12-25T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Exhibitions continue until 31 December across multiple venues; check each venue's timing and entry before going.",
+      "description": "Art exhibitions of the first CII Banaras Biennale remain on view across the city, including at Bharat Kala Bhavan on the BHU campus.",
+      "end": null,
+      "id": "cii-banaras-biennale-exhibitions-2026-12-25",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Multiple venues: Bharat Kala Bhavan (BHU), Jnana Pravaha, Namo Ghat and others"
+      },
+      "name": "CII Banaras Biennale Exhibitions",
+      "source_url": "https://hellobanaras.com/events/cii-banaras-biennale-2026",
+      "start": "2026-12-25T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "religious",
+      "date_confidence": "confirmed",
+      "date_note": "Public holiday. Sarnath Archaeological Museum is closed on Fridays, including 25 December, per reports checked.",
+      "description": "Christmas is celebrated across Varanasi, with crowds visiting the Cantonment cathedral and city churches to see cribs and decorations.",
+      "end": null,
+      "id": "christmas-day-2026-12-25",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Churches across Varanasi, especially St. Mary's Cathedral, Cantonment"
+      },
+      "name": "Christmas Day",
+      "source_url": "http://hellobanaras.com/christmas-in-varanasi",
+      "start": "2026-12-25T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Runs 23 December to 3 January with multiple timed slots; tickets from Rs 399 on District. Premium pricing applies 25-27 December.",
+      "description": "A Christmas-season family carnival with a North Pole experience, snowfall and bubble shows, mascots, games and food stalls at Maldahiya.",
+      "end": null,
+      "id": "duchies-wonderworld-2026-12-25",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Duchie Duchie, Vinayak Plaza Compound, Maldahiya"
+      },
+      "name": "Duchie's Wonderworld (Christmas Day)",
+      "source_url": "https://www.district.in/events/duchies-wonderworld-dec19-2026-buy-tickets",
+      "start": "2026-12-25T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "likely",
+      "date_note": "Listed 22-31 December on the Development Commissioner (Handicrafts) portal as reported; the exact Varanasi ground was not yet published in sources checked, so confirm venue before going.",
+      "description": "A national handicrafts bazaar with about 120 artisan stalls selling handlooms, Banarasi weaves, carpets, brassware and wooden toys.",
+      "end": null,
+      "id": "gandhi-shilp-bazaar-2026-12-25",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Varanasi (exact ground to be announced; historically Bada Lalpur or Chaukaghat)"
+      },
+      "name": "Gandhi Shilp Bazaar (Day 4)",
+      "source_url": "https://www.kashitaxi.in/en/gandhi-shilp-bazaar-varanasi-2026",
+      "start": "2026-12-25T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "religious",
+      "date_confidence": "likely",
+      "date_note": "Traditionally runs 25-27 December from around midday; 2026 gate hours were not yet officially announced in sources checked, so confirm with the cathedral before going.",
+      "description": "The traditional Christmas fair at St. Mary's Cathedral in Cantonment, with a nativity display, stalls and evening crowds.",
+      "end": null,
+      "id": "st-marys-christmas-mela-2026-12-25",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "St. Mary's Cathedral, Cantonment"
+      },
+      "name": "St. Mary's Cathedral Christmas Mela (Day 1)",
+      "source_url": "https://www.kashitaxi.in/en/christmas-in-varanasi-2026-guide",
+      "start": "2026-12-25T00:00:00+05:30"
+    },
+    {
+      "all_day": false,
+      "category": "nightlife",
+      "date_confidence": "confirmed",
+      "date_note": "Listed on District for 25 December with multiple slots, tickets Rs 1,499; check the listing for slot timings and entry rules.",
+      "description": "A ticketed Christmas celebration at The 3rd Floor Bar Stock Exchange in Sigra, part of the Prohibition Week 27 series.",
+      "end": "2026-12-25T23:00:00+05:30",
+      "id": "prohibition-week-27-christmas-2026-12-25",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "The 3rd Floor Bar Stock Exchange, Sigra"
+      },
+      "name": "Prohibition Week 27 | Christmas Celebration",
+      "source_url": "https://www.district.in/events/upcoming-events-in-varanasi",
+      "start": "2026-12-25T15:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Runs 25-27 December; reported hours 9 am-8 pm. Entry is reported free; confirm timings with BHU before going.",
+      "description": "BHU's annual flower exhibition on the Malaviya Bhavan lawns, held for Mahamana Madan Mohan Malaviya's birth anniversary, with winter blooms and competitions.",
+      "end": null,
+      "id": "bhu-flower-show-2026-12-26",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Malaviya Bhavan Lawns, BHU Campus, Lanka"
+      },
+      "name": "BHU Flower Show / Malaviya Smriti Pushp Pradarshani (Day 2)",
+      "source_url": "https://www.kashitaxi.in/en/bhu-flower-show-malaviya-pradarshani-guide",
+      "start": "2026-12-26T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Exhibitions continue until 31 December across multiple venues; check each venue's timing and entry before going.",
+      "description": "Art exhibitions of the first CII Banaras Biennale remain on view across the city, including at Bharat Kala Bhavan on the BHU campus.",
+      "end": null,
+      "id": "cii-banaras-biennale-exhibitions-2026-12-26",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Multiple venues: Bharat Kala Bhavan (BHU), Jnana Pravaha, Namo Ghat and others"
+      },
+      "name": "CII Banaras Biennale Exhibitions",
+      "source_url": "https://hellobanaras.com/events/cii-banaras-biennale-2026",
+      "start": "2026-12-26T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Runs 23 December to 3 January with multiple timed slots; tickets from Rs 399 on District. Premium pricing applies 25-27 December.",
+      "description": "A Christmas-season family carnival with a North Pole experience, snowfall and bubble shows, mascots, games and food stalls at Maldahiya.",
+      "end": null,
+      "id": "duchies-wonderworld-2026-12-26",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Duchie Duchie, Vinayak Plaza Compound, Maldahiya"
+      },
+      "name": "Duchie's Wonderworld (Day 4)",
+      "source_url": "https://www.district.in/events/duchies-wonderworld-dec19-2026-buy-tickets",
+      "start": "2026-12-26T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "likely",
+      "date_note": "Listed 22-31 December on the Development Commissioner (Handicrafts) portal as reported; the exact Varanasi ground was not yet published in sources checked, so confirm venue before going.",
+      "description": "A national handicrafts bazaar with about 120 artisan stalls selling handlooms, Banarasi weaves, carpets, brassware and wooden toys.",
+      "end": null,
+      "id": "gandhi-shilp-bazaar-2026-12-26",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Varanasi (exact ground to be announced; historically Bada Lalpur or Chaukaghat)"
+      },
+      "name": "Gandhi Shilp Bazaar (Day 5)",
+      "source_url": "https://www.kashitaxi.in/en/gandhi-shilp-bazaar-varanasi-2026",
+      "start": "2026-12-26T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "conference",
+      "date_confidence": "confirmed",
+      "date_note": "Conference runs 26-30 December; participation is by registration.",
+      "description": "The International Indian Statistical Association conference opens at BHU, bringing statisticians and data scientists from around the world.",
+      "end": null,
+      "id": "iisa-statistics-conference-day1-2026-12-26",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Department of Statistics, BHU"
+      },
+      "name": "IISA 2026 Statistics Conference (Day 1)",
+      "source_url": "https://www.intindstat.org/conference2026/conferencePrograms",
+      "start": "2026-12-26T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Camp runs 26-30 December; the opening programme was not independently available in the report checked.",
+      "description": "BHU hosts a National Integration Camp for youth from different regions, themed Viksit Bharat@2047.",
+      "end": null,
+      "id": "national-integration-camp-day1-2026-12-26",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Banaras Hindu University (BHU)"
+      },
+      "name": "National Integration Camp at BHU (Day 1)",
+      "source_url": "https://dalimss.news/articles/varanasi-bhu-national-integration-camp-december-26-2026",
+      "start": "2026-12-26T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Final session of the registered workshop that ran 9-26 December.",
+      "description": "The closing valedictory session of BHU's Constructive Personality through Preksha Meditation workshop.",
+      "end": null,
+      "id": "preksha-meditation-valedictory-2026-12-26",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Bharat Adhyayan Kendra, BHU, Lanka"
+      },
+      "name": "Preksha Meditation Workshop Valedictory",
+      "source_url": "https://dalimss.news/articles/varanasi-lanka-bhu-meditation-workshop-dec9-2026",
+      "start": "2026-12-26T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "religious",
+      "date_confidence": "likely",
+      "date_note": "Traditionally runs 25-27 December from around midday; 2026 gate hours were not yet officially announced in sources checked, so confirm with the cathedral before going.",
+      "description": "The traditional Christmas fair at St. Mary's Cathedral in Cantonment, with a nativity display, stalls and evening crowds.",
+      "end": null,
+      "id": "st-marys-christmas-mela-2026-12-26",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "St. Mary's Cathedral, Cantonment"
+      },
+      "name": "St. Mary's Cathedral Christmas Mela (Day 2)",
+      "source_url": "https://www.kashitaxi.in/en/christmas-in-varanasi-2026-guide",
+      "start": "2026-12-26T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "religious",
+      "date_confidence": "confirmed",
+      "date_note": "Moonrise is about 9:07 pm in Varanasi.",
+      "description": "The Sankashti Chaturthi fast for Ganesh is observed, with devotees breaking the fast after moonrise in the evening.",
+      "end": null,
+      "id": "akhuratha-sankashti-chaturthi-2026-12-27",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Ganesh temples across Varanasi"
+      },
+      "name": "Akhuratha Sankashti Chaturthi",
+      "source_url": "https://hellobanaras.com/varanasi-in-december-2026",
+      "start": "2026-12-27T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Runs 25-27 December; reported hours 9 am-6 pm. Entry is reported free; confirm timings with BHU before going.",
+      "description": "BHU's annual flower exhibition on the Malaviya Bhavan lawns, held for Mahamana Madan Mohan Malaviya's birth anniversary, with winter blooms and competitions.",
+      "end": null,
+      "id": "bhu-flower-show-2026-12-27",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Malaviya Bhavan Lawns, BHU Campus, Lanka"
+      },
+      "name": "BHU Flower Show / Malaviya Smriti Pushp Pradarshani (Final Day)",
+      "source_url": "https://www.kashitaxi.in/en/bhu-flower-show-malaviya-pradarshani-guide",
+      "start": "2026-12-27T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Exhibitions continue until 31 December across multiple venues; check each venue's timing and entry before going.",
+      "description": "Art exhibitions of the first CII Banaras Biennale remain on view across the city, including at Bharat Kala Bhavan on the BHU campus.",
+      "end": null,
+      "id": "cii-banaras-biennale-exhibitions-2026-12-27",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Multiple venues: Bharat Kala Bhavan (BHU), Jnana Pravaha, Namo Ghat and others"
+      },
+      "name": "CII Banaras Biennale Exhibitions",
+      "source_url": "https://hellobanaras.com/events/cii-banaras-biennale-2026",
+      "start": "2026-12-27T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Runs 23 December to 3 January with multiple timed slots; tickets from Rs 399 on District. Premium pricing applies 25-27 December.",
+      "description": "A Christmas-season family carnival with a North Pole experience, snowfall and bubble shows, mascots, games and food stalls at Maldahiya.",
+      "end": null,
+      "id": "duchies-wonderworld-2026-12-27",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Duchie Duchie, Vinayak Plaza Compound, Maldahiya"
+      },
+      "name": "Duchie's Wonderworld (Day 5)",
+      "source_url": "https://www.district.in/events/duchies-wonderworld-dec19-2026-buy-tickets",
+      "start": "2026-12-27T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "likely",
+      "date_note": "Listed 22-31 December on the Development Commissioner (Handicrafts) portal as reported; the exact Varanasi ground was not yet published in sources checked, so confirm venue before going.",
+      "description": "A national handicrafts bazaar with about 120 artisan stalls selling handlooms, Banarasi weaves, carpets, brassware and wooden toys.",
+      "end": null,
+      "id": "gandhi-shilp-bazaar-2026-12-27",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Varanasi (exact ground to be announced; historically Bada Lalpur or Chaukaghat)"
+      },
+      "name": "Gandhi Shilp Bazaar (Day 6)",
+      "source_url": "https://www.kashitaxi.in/en/gandhi-shilp-bazaar-varanasi-2026",
+      "start": "2026-12-27T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "conference",
+      "date_confidence": "confirmed",
+      "date_note": "Conference runs 26-30 December; participation is by registration.",
+      "description": "Day two of the International Indian Statistical Association conference at BHU, with plenary and invited talks.",
+      "end": null,
+      "id": "iisa-statistics-conference-day2-2026-12-27",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Department of Statistics, BHU"
+      },
+      "name": "IISA 2026 Statistics Conference (Day 2)",
+      "source_url": "https://www.intindstat.org/conference2026/conferencePrograms",
+      "start": "2026-12-27T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "cultural",
+      "date_confidence": "confirmed",
+      "date_note": "Camp runs 26-30 December.",
+      "description": "The National Integration Camp continues at BHU with youth participants from across India.",
+      "end": null,
+      "id": "national-integration-camp-day2-2026-12-27",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Banaras Hindu University (BHU)"
+      },
+      "name": "National Integration Camp at BHU (Day 2)",
+      "source_url": "https://dalimss.news/articles/varanasi-bhu-national-integration-camp-december-26-2026",
+      "start": "2026-12-27T00:00:00+05:30"
+    },
+    {
+      "all_day": true,
+      "category": "religious",
+      "date_confidence": "likely",
+      "date_note": "Traditionally runs 25-27 December from around midday; 2026 gate hours were not yet officially announced in sources checked, so confirm with the cathedral before going.",
+      "description": "The traditional Christmas fair at St. Mary's Cathedral in Cantonment, with a nativity display, stalls and evening crowds.",
+      "end": null,
+      "id": "st-marys-christmas-mela-2026-12-27",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "St. Mary's Cathedral, Cantonment"
+      },
+      "name": "St. Mary's Cathedral Christmas Mela (Final Day)",
+      "source_url": "https://www.kashitaxi.in/en/christmas-in-varanasi-2026-guide",
+      "start": "2026-12-27T00:00:00+05:30"
+    },
+    {
+      "all_day": false,
+      "category": "music",
+      "date_confidence": "confirmed",
+      "date_note": "Ticketed from Rs 999; ages 16+ per listing.",
+      "description": "Billed as Varanasi's first rock concert, with headliners Swastik The Band and Wintergate and local openers Vaani and Maharshi.",
+      "end": "2026-12-27T22:00:00+05:30",
+      "id": "rock-in-banaras-2026-12-27",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "Torque Pub & Brewery, The Mall Road, Cantonment"
+      },
+      "name": "Rock in Banaras",
+      "source_url": "https://www.trivotours.com/rock-in-banaras?utm_source=meta&utm_medium=paid_social&utm_campaign=rock_in_banaras_2026",
+      "start": "2026-12-27T17:00:00+05:30"
+    },
+    {
+      "all_day": false,
+      "category": "comedy",
+      "date_confidence": "confirmed",
+      "date_note": "Ticketed: Rs 299-499 on BookMyShow/District.",
+      "description": "Hindi storytelling and poetry performer Ayush Agarwal brings his Tum Tak show to Sigra.",
+      "end": "2026-12-27T18:30:00+05:30",
+      "id": "tum-tak-ayush-agarwal-2026-12-27",
+      "image_url": null,
+      "location": {
+        "coordinate_precision": null,
+        "lat": null,
+        "lng": null,
+        "name": "VNS Live Studio, Hotel Varuna, Gulab Bagh Colony, Sigra"
+      },
+      "name": "Tum Tak ft. Ayush Agarwal",
+      "source_url": "https://in.bookmyshow.com/events/tum-tak-ft-ayush-agarwal/ET00507096",
+      "start": "2026-12-27T17:00:00+05:30"
     }
-  ]
+  ],
+  "generated_at": "2026-12-20T17:21:25+05:30",
+  "location": "Varanasi, India",
+  "window": {
+    "end": "2026-12-27",
+    "start": "2026-12-21"
+  }
 }
