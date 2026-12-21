@@ -34,12 +34,14 @@ import androidx.compose.ui.unit.sp
  */
 object Features {
     const val EVENTS = true
+    const val PODCAST = true
     const val BUSINESS = false
     const val COMMUNITY = false
     const val EXPLORE = false
 
     fun isLive(route: Route): Boolean = when (route) {
         Route.EVENTS -> EVENTS
+        Route.PODCAST -> PODCAST
         Route.BUSINESS -> BUSINESS
         Route.COMMUNITY -> COMMUNITY
         Route.EXPLORE -> EXPLORE

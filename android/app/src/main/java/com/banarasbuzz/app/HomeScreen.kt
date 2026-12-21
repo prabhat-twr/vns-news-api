@@ -122,6 +122,26 @@ fun HomeScreen(vm: FeedViewModel, actions: AppActions) {
             modifier = Modifier.padding(start = 16.dp, end = 16.dp, top = 12.dp),
         )
 
+        // Daily Podcast strip
+        Row(
+            Modifier
+                .padding(start = 16.dp, end = 16.dp, top = 12.dp)
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(16.dp))
+                .background(BB.Tile)
+                .clickable { actions.go(Route.PODCAST) }
+                .padding(horizontal = 16.dp, vertical = 14.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Text("🎙️", fontSize = 22.sp)
+            Spacer(Modifier.width(10.dp))
+            Column(Modifier.weight(1f)) {
+                Text("Daily Podcast", fontWeight = FontWeight.Bold, color = BB.Ink, fontSize = 15.sp)
+                Text("आज का बुलेटिन सुनें • Hindi + English", color = BB.Muted, fontSize = 12.5.sp)
+            }
+            Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null, tint = BB.Saffron)
+        }
+
         // Varanasi Shorts from the last week
         Spacer(Modifier.height(4.dp))
         ShortsRow(vm)

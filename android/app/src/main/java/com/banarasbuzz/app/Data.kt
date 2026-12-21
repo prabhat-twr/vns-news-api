@@ -54,6 +54,23 @@ data class ShortVideo(
     val publishedMillis: Long,
 )
 
+/** One Daily Podcast episode (podcast.json); played through YouTube's embedded player. */
+data class PodcastEpisode(
+    val id: String,
+    val date: String,
+    val lang: String,
+    val title: String,
+    val youtubeId: String,
+    val duration: String,
+)
+
+/** The Daily Podcast show (podcast.json), episodes newest first. */
+data class Podcast(
+    val show: String = "Banaras Buzz News",
+    val playlistId: String? = null,
+    val episodes: List<PodcastEpisode> = emptyList(),
+)
+
 /** One tithi / nakshatra / yoga / karana entry. `endsAt` is 0 when it runs past the day. */
 data class Anga(val name: String, val paksha: String?, val endsAt: Long, val nameHi: String? = null)
 
@@ -108,6 +125,8 @@ data class Feed(
     val nextDays: Map<String, Panchang> = emptyMap(),
     /** Varanasi Shorts from the last 7 days, newest first. */
     val shorts: List<ShortVideo> = emptyList(),
+    /** Daily Podcast show and its episodes (podcast.json). */
+    val podcast: Podcast = Podcast(),
     val offline: Boolean = false,
 )
 
@@ -207,6 +226,33 @@ internal fun parseShorts(text: String?): List<ShortVideo> {
         }.sortedByDescending { it.publishedMillis }
     } catch (e: Exception) {
         emptyList()
+    }
+}
+
+internal fun parsePodcast(text: String?): Podcast {
+    if (text == null) return Podcast()
+    return try {
+        val o = JSONObject(text)
+        val arr = o.optJSONArray("episodes")
+        val episodes = if (arr == null) emptyList() else (0 until arr.length()).mapNotNull { i ->
+            val e = arr.optJSONObject(i) ?: return@mapNotNull null
+            val youtubeId = e.str("youtubeId") ?: return@mapNotNull null
+            PodcastEpisode(
+                id = e.str("id") ?: youtubeId,
+                date = e.str("date") ?: "",
+                lang = e.str("lang") ?: "hi",
+                title = e.str("title") ?: "Banaras Buzz News",
+                youtubeId = youtubeId,
+                duration = e.str("duration") ?: "",
+            )
+        }.sortedByDescending { it.date }
+        Podcast(
+            show = o.str("show") ?: "Banaras Buzz News",
+            playlistId = o.str("playlistId"),
+            episodes = episodes,
+        )
+    } catch (e: Exception) {
+        Podcast()
     }
 }
 
@@ -434,5 +480,6 @@ internal fun assembleFeed(fetch: (String) -> String?): Feed {
         observances = observances,
         nextDays = nextDays,
         shorts = parseShorts(fetch("shorts.json")),
+        podcast = parsePodcast(fetch("podcast.json")),
     )
 }

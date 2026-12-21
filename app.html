@@ -196,7 +196,7 @@ canvas.scene { display: block; width: 100%; height: 100%; }
 "use strict";
 const RAW = "https://raw.githubusercontent.com/prabhat-twr/vns-news-api/";
 const FILES = ["news.json", "manual-news.json", "events.json", "manual-events.json", "hidden.json",
-  "varanasi-panchang-daily.json", "varanasi-panchang-calendar.json", "varanasi-panchang-days.json"];
+  "podcast.json", "varanasi-panchang-daily.json", "varanasi-panchang-calendar.json", "varanasi-panchang-days.json"];
 
 // ---------- small helpers ----------
 const $ = (s) => document.querySelector(s);
@@ -332,7 +332,7 @@ const photo = (url, fallback) => url ? `<img src="${esc(url)}" alt="" loading="l
 
 // ---------- data ----------
 const S = { feed: null, source: "", files: {}, cityId: store.get("city", "varanasi"), saved: store.get("saved", {}),
-  newsTab: 0, newsQuery: "", newsSearch: false, panDate: null, year: null, yearState: "idle", yearFilter: 0, eventsTab: 0, bizTab: 0, comTab: 0, exploreQuery: "", stack: [] };
+  newsTab: 0, newsQuery: "", newsSearch: false, panDate: null, year: null, yearState: "idle", yearFilter: 0, eventsTab: 0, podTab: 0, podPlay: null, bizTab: 0, comTab: 0, exploreQuery: "", stack: [] };
 
 async function fetchText(name, ref) {
   const bases = ref ? [RAW + ref + "/"] : ["./", RAW + "main/"];
@@ -382,7 +382,13 @@ function assembleFeed() {
   // Today's entry from the 8-day file when there is one; otherwise the single-day file.
   const days = (json("varanasi-panchang-days.json") || {}).days || [];
   const panchang = days.find((d) => d.date === todayIso()) || json("varanasi-panchang-daily.json") || null;
-  return { news, events, panchang, calendar: cal || null, observances, daysAhead: days.filter((d) => d.date >= todayIso()).length };
+  const pod = json("podcast.json") || {};
+  const podcast = { show: str(pod, "show") || "Banaras Buzz News", playlistId: str(pod, "playlistId"),
+    episodes: (Array.isArray(pod.episodes) ? pod.episodes : []).filter((o) => str(o, "youtubeId")).map((o) => ({
+      id: str(o, "id") || o.youtubeId, date: str(o, "date") || "", lang: str(o, "lang") || "hi",
+      title: str(o, "title") || "Banaras Buzz News", youtubeId: o.youtubeId, duration: str(o, "duration") || "" }))
+      .sort((a, b) => (a.date < b.date ? 1 : -1)) };
+  return { news, events, panchang, podcast, calendar: cal || null, observances, daysAhead: days.filter((d) => d.date >= todayIso()).length };
 }
 // The year file (~60 KB gzipped) is loaded only when someone looks beyond today.
 // Tries once; after a failure only an explicit retry (force) downloads again, so redraws don't loop.
@@ -419,8 +425,8 @@ function toggleSaved(id) { S.saved[id] = !S.saved[id]; store.set("saved", S.save
 
 // ---------- navigation ----------
 const TABS = [["home", "Home"], ["news", "News"], ["panchang", "Panchang"], ["explore", "Explore"], ["more", "More"]];
-const PARENT_TAB = { events: "explore", business: "explore", community: "explore", check: "more", year: "panchang" };
-const ROUTES = ["home", "news", "panchang", "explore", "more", "events", "business", "community", "check", "year"];
+const PARENT_TAB = { podcast: "home", events: "explore", business: "explore", community: "explore", check: "more", year: "panchang" };
+const ROUTES = ["home", "news", "panchang", "explore", "more", "events", "business", "community", "check", "year", "podcast"];
 const current = () => { const h = location.hash.slice(1); return ROUTES.includes(h) ? h : "home"; };
 function go(r) { if (current() === r) render(); else location.hash = r; }
 function back() { if (S.stack.length > 1) history.back(); else go(PARENT_TAB[current()] || "home"); }
@@ -446,6 +452,7 @@ function homeScreen() {
       <a class="tile qtile" href="#events"><span class="e">📅</span><b>आज बनारस में</b>${FEATURES.events ? "<span>Events &amp; More</span>" : SOON_BADGE}</a>
       <a class="tile qtile" href="#business"><span class="e">🏪</span><b>लोकल बिजनेस</b>${FEATURES.business ? "<span>Shops &amp; Markets</span>" : SOON_BADGE}</a>
     </div>
+    <a class="tile strip" href="#podcast"><span style="font-size:22px">🎙️</span><div style="flex:1"><b>Daily Podcast</b><div class="muted small">आज का बुलेटिन सुनें • Hindi + English</div></div><span style="color:var(--saffron);width:24px">${icon("right")}</span></a>
     <a class="tile strip" href="#community"><span style="font-size:22px">📍</span><div style="flex:1"><b>My Banaras</b>${FEATURES.community ? `<div class="muted small">Stories • Photos • City pulse</div>` : SOON_BADGE}</div><span style="color:var(--saffron);width:24px">${icon("right")}</span></a>
     ${top.length ? `<div style="display:flex;align-items:center"><h2 class="sec" style="flex:1">आज की 5 बड़ी खबरें</h2><a href="#news" style="color:var(--saffron);font-weight:600;font-size:13.5px">सभी देखें</a></div>
     ${top.map((n, i) => `<a class="row-link" ${n.sourceUrl ? `href="${esc(n.sourceUrl)}" target="_blank" rel="noopener"` : ""}><span class="num">${i + 1}</span>
@@ -572,6 +579,30 @@ const PLACES = [
   ["tourist-info", "Tourist Information", "Maps, guides and help desks", "Varanasi Cantt", "Services", "ℹ️", ["#7FB3D5", "#2E5E8C"], "Tourist information centre Varanasi"],
 ].map(([id, name, tagline, area, cat, emoji, colors, q, tag]) => ({ id, name, tagline, area, cat, emoji, colors, q, tag }));
 const emojiArt = (e, cols) => `<span class="emoji-art" style="background:linear-gradient(135deg,${cols[0]},${cols[1]})">${e}</span>`;
+
+function podcastScreen() {
+  const pod = S.feed.podcast || { episodes: [] };
+  const lang = S.podTab === 1 ? "en" : "hi";
+  const list = pod.episodes.filter((e) => e.lang === lang);
+  const play = list.find((e) => e.youtubeId === S.podPlay) || list[0];
+  return `<div class="screen">
+    ${header("Daily Podcast")}
+    <div class="muted small" style="margin:4px 2px 10px">🎙️ ${esc(pod.show)} — बनारस का रोज़ का समाचार बुलेटिन, करीब 10 मिनट।</div>
+    ${utabs(["हिंदी", "English"], S.podTab, "pod")}
+    ${!play ? `<div class="empty">अभी कोई episode नहीं है।</div>` : `
+    <div style="border-radius:18px;overflow:hidden;background:#000;aspect-ratio:1/1;max-height:420px;margin:10px auto;width:100%">
+      <iframe src="https://www.youtube.com/embed/${esc(play.youtubeId)}?rel=0" title="${esc(play.title)}" style="width:100%;height:100%;border:0" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+    </div>
+    <div style="font-weight:700;line-height:1.4">${esc(play.title)}</div>
+    <div class="muted small">${esc([play.date ? hindiLongDate(play.date) : "", play.duration].filter(Boolean).join(" • "))}</div>
+    ${list.length > 1 ? `<h2 class="sec">पुराने episodes</h2>` + list.map((e) => `
+      <button class="row-link" data-act="pod-play" data-id="${esc(e.youtubeId)}" style="width:100%;text-align:left;background:none;border:0;cursor:pointer">
+        <span style="font-size:20px">${e.youtubeId === play.youtubeId ? "▶️" : "🎧"}</span>
+        <div style="min-width:0"><div class="clamp2" style="font-weight:600">${esc(e.title)}</div>
+        <div class="muted small">${esc([e.date ? hindiShortDate(e.date) : "", e.duration].filter(Boolean).join(" • "))}</div></div></button>`).join("") : ""}
+    ${pod.playlistId ? `<a class="tile strip" href="https://www.youtube.com/playlist?list=${esc(pod.playlistId)}" target="_blank" rel="noopener" style="margin-top:14px"><span style="font-size:20px">▶️</span><div style="flex:1"><b>YouTube Music पर सुनें</b><div class="muted small">सभी episodes एक जगह</div></div></a>` : ""}`}
+  </div>`;
+}
 
 function businessScreen() {
   const cats = ["All", "Food", "Shopping", "Services"];
@@ -799,7 +830,7 @@ function comingSoonScreen(r) {
 }
 
 const SCREENS = { home: homeScreen, news: newsScreen, panchang: panchangScreen, explore: exploreScreen, more: moreScreen, year: yearScreen,
-  events: eventsScreen, business: businessScreen, community: communityScreen, check: checkScreen };
+  events: eventsScreen, podcast: podcastScreen, business: businessScreen, community: communityScreen, check: checkScreen };
 function render() {
   const r = current();
   const tab = PARENT_TAB[r] || r;
@@ -816,7 +847,7 @@ document.addEventListener("click", async (ev) => {
   if (!t) return;
   if (t.dataset.tab) {
     const i = +t.dataset.i;
-    ({ news: () => (S.newsTab = i), events: () => (S.eventsTab = i), biz: () => (S.bizTab = i), com: () => (S.comTab = i), year: () => (S.yearFilter = i) })[t.dataset.tab]();
+    ({ news: () => (S.newsTab = i), events: () => (S.eventsTab = i), pod: () => { S.podTab = i; S.podPlay = null; }, biz: () => (S.bizTab = i), com: () => (S.comTab = i), year: () => (S.yearFilter = i) })[t.dataset.tab]();
     render(); return;
   }
   const act = t.dataset.act;
@@ -825,6 +856,7 @@ document.addEventListener("click", async (ev) => {
   if (act === "year-retry") { ensureYear(true); render(); return; }
   if (act === "back") back();
   else if (act === "news-search") { S.newsSearch = !S.newsSearch; if (!S.newsSearch) S.newsQuery = ""; render(); $("#news-q")?.focus(); }
+  else if (act === "pod-play") { S.podPlay = t.dataset.id; render(); window.scrollTo(0, 0); }
   else if (act === "save") { toggleSaved(t.dataset.id); toast(isSaved(t.dataset.id) ? "सहेजा गया" : "हटाया गया"); render(); }
   else if (act === "like") { toggleSaved("like-" + t.dataset.id); render(); }
   else if (act === "vote") { store.set("poll", t.dataset.v); render(); }
