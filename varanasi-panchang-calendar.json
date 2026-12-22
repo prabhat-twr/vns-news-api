@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T06:29:15+05:30",
+  "generated_at": "2026-12-23T05:01:07+05:30",
   "location": {
     "name": "Varanasi, Uttar Pradesh, India",
     "lat": 25.3176,
     "lng": 82.9739
   },
   "window": {
-    "start": "2026-12-22",
-    "end": "2027-02-04"
+    "start": "2026-12-23",
+    "end": "2027-02-05"
   },
   "calculation_method": "Drik Ganita (JPL DE421 ephemeris, Lahiri ayanamsa)",
   "observances": [
