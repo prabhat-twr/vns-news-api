@@ -1,29 +1,16 @@
 {
-  "generated_at": "2026-12-23T05:01:07+05:30",
+  "generated_at": "2026-12-24T04:59:17+05:30",
   "location": {
     "name": "Varanasi, Uttar Pradesh, India",
     "lat": 25.3176,
     "lng": 82.9739
   },
   "window": {
-    "start": "2026-12-23",
-    "end": "2027-02-05"
+    "start": "2026-12-24",
+    "end": "2027-02-06"
   },
   "calculation_method": "Drik Ganita (JPL DE421 ephemeris, Lahiri ayanamsa)",
   "observances": [
-    {
-      "id": "margashirsha-purnima-vrat-2026-12-23",
-      "name": "Margashirsha Purnima Vrat",
-      "name_hi": "मार्गशीर्ष पूर्णिमा व्रत",
-      "type": "vrat",
-      "date": "2026-12-23",
-      "tithi": "Purnima",
-      "paksha": "Shukla",
-      "month": "Margashirsha",
-      "description": "Full-moon fast; Satyanarayan puja is common.",
-      "date_confidence": "calculated",
-      "source_url": null
-    },
     {
       "id": "sankashti-chaturthi-2026-12-26",
       "name": "Sankashti Chaturthi",
@@ -203,6 +190,19 @@
       "paksha": "Krishna",
       "month": "Magha",
       "description": "Monthly night of Shiva.",
+      "date_confidence": "calculated",
+      "source_url": null
+    },
+    {
+      "id": "magha-amavasya-2027-02-06",
+      "name": "Magha Amavasya",
+      "name_hi": "माघ अमावस्या",
+      "type": "vrat",
+      "date": "2027-02-06",
+      "tithi": "Amavasya",
+      "paksha": "Krishna",
+      "month": "Magha",
+      "description": "New moon; day for tarpan and Ganga snan.",
       "date_confidence": "calculated",
       "source_url": null
     }
