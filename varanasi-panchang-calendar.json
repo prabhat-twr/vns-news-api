@@ -1,29 +1,16 @@
 {
-  "generated_at": "2026-12-26T04:41:46+05:30",
+  "generated_at": "2026-12-27T03:53:54+05:30",
   "location": {
     "name": "Varanasi, Uttar Pradesh, India",
     "lat": 25.3176,
     "lng": 82.9739
   },
   "window": {
-    "start": "2026-12-26",
-    "end": "2027-02-08"
+    "start": "2026-12-27",
+    "end": "2027-02-09"
   },
   "calculation_method": "Drik Ganita (JPL DE421 ephemeris, Lahiri ayanamsa)",
   "observances": [
-    {
-      "id": "sankashti-chaturthi-2026-12-26",
-      "name": "Sankashti Chaturthi",
-      "name_hi": "संकष्टी चतुर्थी",
-      "type": "vrat",
-      "date": "2026-12-26",
-      "tithi": "Chaturthi",
-      "paksha": "Krishna",
-      "month": "Pausha",
-      "description": "Ganesha fast broken at moonrise.",
-      "date_confidence": "calculated",
-      "source_url": null
-    },
     {
       "id": "saphala-ekadashi-2027-01-03",
       "name": "Saphala Ekadashi",
