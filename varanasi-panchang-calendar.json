@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T04:08:30+05:30",
+  "generated_at": "2026-12-29T07:34:51+05:30",
   "location": {
     "name": "Varanasi, Uttar Pradesh, India",
     "lat": 25.3176,
     "lng": 82.9739
   },
   "window": {
-    "start": "2026-12-28",
-    "end": "2027-02-10"
+    "start": "2026-12-29",
+    "end": "2027-02-11"
   },
   "calculation_method": "Drik Ganita (JPL DE421 ephemeris, Lahiri ayanamsa)",
   "observances": [
@@ -203,6 +203,19 @@
       "paksha": "Shukla",
       "month": "Magha",
       "description": "Monthly Ganesha vrat.",
+      "date_confidence": "calculated",
+      "source_url": null
+    },
+    {
+      "id": "vasant-panchami-2027-02-11",
+      "name": "Vasant Panchami",
+      "name_hi": "वसंत पंचमी",
+      "type": "tyohar",
+      "date": "2027-02-11",
+      "tithi": "Panchami",
+      "paksha": "Shukla",
+      "month": "Magha",
+      "description": "Saraswati Puja; spring begins.",
       "date_confidence": "calculated",
       "source_url": null
     }
