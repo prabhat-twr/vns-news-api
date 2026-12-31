@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T05:29:34+05:30",
+  "generated_at": "2027-01-01T05:23:20+05:30",
   "location": {
     "name": "Varanasi, Uttar Pradesh, India",
     "lat": 25.3176,
@@ -7,93 +7,6 @@
   },
   "calculation_method": "Drik Ganita (JPL DE421 ephemeris, Lahiri ayanamsa)",
   "days": [
-    {
-      "date": "2026-12-31",
-      "vara": "Thursday (Guruvara)",
-      "vara_hi": "गुरुवार",
-      "lunar_month": {
-        "purnimanta": "Pausha",
-        "purnimanta_hi": "पौष",
-        "amanta": "Margashirsha",
-        "adhik": false
-      },
-      "tithi": [
-        {
-          "name": "Ashtami",
-          "name_hi": "अष्टमी",
-          "paksha": "Krishna",
-          "ends_at": "2026-12-31T12:32:00+05:30"
-        },
-        {
-          "name": "Navami",
-          "name_hi": "नवमी",
-          "paksha": "Krishna",
-          "ends_at": null
-        }
-      ],
-      "nakshatra": [
-        {
-          "name": "Hasta",
-          "name_hi": "हस्त",
-          "ends_at": "2026-12-31T16:13:00+05:30"
-        },
-        {
-          "name": "Chitra",
-          "name_hi": "चित्रा",
-          "ends_at": null
-        }
-      ],
-      "yoga": [
-        {
-          "name": "Shobhana",
-          "name_hi": "शोभन",
-          "ends_at": "2026-12-31T12:26:00+05:30"
-        },
-        {
-          "name": "Atiganda",
-          "name_hi": "अतिगण्ड",
-          "ends_at": null
-        }
-      ],
-      "karana": [
-        {
-          "name": "Kaulava",
-          "name_hi": "कौलव",
-          "ends_at": "2026-12-31T12:32:00+05:30"
-        },
-        {
-          "name": "Taitila",
-          "name_hi": "तैतिल",
-          "ends_at": "2027-01-01T00:46:00+05:30"
-        },
-        {
-          "name": "Garaja",
-          "name_hi": "गर",
-          "ends_at": null
-        }
-      ],
-      "sunrise": "2026-12-31T06:43:00+05:30",
-      "sunset": "2026-12-31T17:18:00+05:30",
-      "moonrise": "2027-01-01T00:57:00+05:30",
-      "moonset": "2026-12-31T11:49:00+05:30",
-      "rahu_kaal": {
-        "start": "2026-12-31T13:20:00+05:30",
-        "end": "2026-12-31T14:39:00+05:30"
-      },
-      "yamaganda_kaal": {
-        "start": "2026-12-31T06:43:00+05:30",
-        "end": "2026-12-31T08:02:00+05:30"
-      },
-      "gulika_kaal": {
-        "start": "2026-12-31T09:22:00+05:30",
-        "end": "2026-12-31T10:41:00+05:30"
-      },
-      "abhijit_muhurat": {
-        "start": "2026-12-31T11:39:00+05:30",
-        "end": "2026-12-31T12:22:00+05:30"
-      },
-      "festivals_and_vrats": []
-    },
     {
       "date": "2027-01-01",
       "vara": "Friday (Shukravara)",
@@ -716,6 +629,93 @@
           "type": "vrat"
         }
       ]
+    },
+    {
+      "date": "2027-01-08",
+      "vara": "Friday (Shukravara)",
+      "vara_hi": "शुक्रवार",
+      "lunar_month": {
+        "purnimanta": "Pausha",
+        "purnimanta_hi": "पौष",
+        "amanta": "Pausha",
+        "adhik": false
+      },
+      "tithi": [
+        {
+          "name": "Pratipada",
+          "name_hi": "प्रतिपदा",
+          "paksha": "Shukla",
+          "ends_at": "2027-01-09T04:34:00+05:30"
+        },
+        {
+          "name": "Dwitiya",
+          "name_hi": "द्वितीया",
+          "paksha": "Shukla",
+          "ends_at": null
+        }
+      ],
+      "nakshatra": [
+        {
+          "name": "Purva Ashadha",
+          "name_hi": "पूर्वाषाढ़ा",
+          "ends_at": "2027-01-08T09:12:00+05:30"
+        },
+        {
+          "name": "Uttara Ashadha",
+          "name_hi": "उत्तराषाढ़ा",
+          "ends_at": null
+        }
+      ],
+      "yoga": [
+        {
+          "name": "Vyaghata",
+          "name_hi": "व्याघात",
+          "ends_at": "2027-01-08T15:21:00+05:30"
+        },
+        {
+          "name": "Harshana",
+          "name_hi": "हर्षण",
+          "ends_at": null
+        }
+      ],
+      "karana": [
+        {
+          "name": "Kimstughna",
+          "name_hi": "किंस्तुघ्न",
+          "ends_at": "2027-01-08T15:14:00+05:30"
+        },
+        {
+          "name": "Bava",
+          "name_hi": "बव",
+          "ends_at": "2027-01-09T04:34:00+05:30"
+        },
+        {
+          "name": "Balava",
+          "name_hi": "बालव",
+          "ends_at": null
+        }
+      ],
+      "sunrise": "2027-01-08T06:45:00+05:30",
+      "sunset": "2027-01-08T17:24:00+05:30",
+      "moonrise": "2027-01-08T07:06:00+05:30",
+      "moonset": "2027-01-08T17:49:00+05:30",
+      "rahu_kaal": {
+        "start": "2027-01-08T10:44:00+05:30",
+        "end": "2027-01-08T12:04:00+05:30"
+      },
+      "yamaganda_kaal": {
+        "start": "2027-01-08T14:44:00+05:30",
+        "end": "2027-01-08T16:04:00+05:30"
+      },
+      "gulika_kaal": {
+        "start": "2027-01-08T08:05:00+05:30",
+        "end": "2027-01-08T09:24:00+05:30"
+      },
+      "abhijit_muhurat": {
+        "start": "2027-01-08T11:43:00+05:30",
+        "end": "2027-01-08T12:25:00+05:30"
+      },
+      "festivals_and_vrats": []
     }
   ]
 }
